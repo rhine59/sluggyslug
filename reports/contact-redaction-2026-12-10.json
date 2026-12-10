@@ -1,0 +1,1939 @@
+{
+  "date": "2026-12-10",
+  "scope": "/volume1/web/slugs/new",
+  "files_inspected": 2311,
+  "changed_files": [
+    {
+      "path": "Newsletters/07May.htm",
+      "counts": {
+        "phone": 2,
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "efde9a58449edde08fb6efad1f66260bb88a2f17321b4aa84609aaf3f78499bb",
+      "after_sha256": "6c66eec2d4c781099e402f68c2cbd485de7b22aa9ac89942a2948f4437173744"
+    },
+    {
+      "path": "Newsletters/Apr04.htm",
+      "counts": {
+        "contact-link": 1,
+        "email": 2,
+        "phone": 9
+      },
+      "before_sha256": "b68c422c1f3b1a8cb2826732d986d2e7fe2effc70745b5dbe196027800430816",
+      "after_sha256": "82863da85284ff6696c380fef699d5dd7f26090e4c230c41f7ae5df908d5e8fc"
+    },
+    {
+      "path": "Newsletters/April99.html",
+      "counts": {
+        "phone": 1
+      },
+      "before_sha256": "4c0c9033250270dec9d111feaaf524755e0eeb28d950b8cfa85f31b1d6d3caef",
+      "after_sha256": "41e75cfedb7e2ec476ebd46c922d8ce0063c7d5adc651a77110e30d2298f5e46"
+    },
+    {
+      "path": "Newsletters/December00.htm",
+      "counts": {
+        "phone": 2
+      },
+      "before_sha256": "3dd0ef907bd71c1a3532c381dbbbb1b0a42f7d3111a2a0c05c54956c5eefccb9",
+      "after_sha256": "b69bdb708baa3a7622211ecc6b12afa4be5147f8dc157f0b1b4ca17230ffa3e4"
+    },
+    {
+      "path": "Newsletters/June01.htm",
+      "counts": {
+        "phone": 4,
+        "email": 1
+      },
+      "before_sha256": "3462d4fd7ddf9863dec5e2678fb380b6f1af343f05f46dc8cf6d560cc609ab7a",
+      "after_sha256": "5e6727f07017c6ddc5b45665a02384f45e9404120a4e16dd2e8ff73fae03fdec"
+    },
+    {
+      "path": "Newsletters/Mar02.htm",
+      "counts": {
+        "phone": 11,
+        "email": 1
+      },
+      "before_sha256": "60eecd622d23b3c4f78674c099c21bcde2314a86c4a5960f8099d86407407b66",
+      "after_sha256": "1f3361e4c05a86d1db959c74d8bc9aa420fbf39367bc139854a9bb0baf5813cf"
+    },
+    {
+      "path": "Newsletters/Mar03.htm",
+      "counts": {
+        "phone": 13,
+        "contact-link": 1,
+        "email": 2
+      },
+      "before_sha256": "cde79d51343d76ba953fb19dd8dff5db2df0174e3b67c819af020217e2ed1161",
+      "after_sha256": "1a7b38b37d60f25a0b0a94c56169c3533817569206079a0279cafa4258364b43"
+    },
+    {
+      "path": "Newsletters/Mar07.htm",
+      "counts": {
+        "phone": 1,
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "d79dbb75aeca0e7485b72467a1b45e0fd50a5f64f7f9c8763367943156cd8408",
+      "after_sha256": "df5a929d0eb4a37de9107367d290d7f810118c4f2245a1191415c31da5beefc3"
+    },
+    {
+      "path": "Newsletters/May96.html",
+      "counts": {
+        "phone": 8,
+        "email": 9
+      },
+      "before_sha256": "05325f55c5f19ef70e7821c99215044b5f4d3b40b0f3aa22f30b50bb6fc29424",
+      "after_sha256": "3dc8d84b5458cee7f457ce173b6daddc59af9d37ad4a628e4f2e327b4d3fea03"
+    },
+    {
+      "path": "Newsletters/Nov2001.htm",
+      "counts": {
+        "email": 2,
+        "phone": 9
+      },
+      "before_sha256": "2cc38f5b6d4ceb790305c698a56f4cfc3ff7e8738de9f9d53c6b429d7be09945",
+      "after_sha256": "b6b7f891d6c72084198e1fe3a8b0c35788d6d116ec2d3ed4d51e6363952cbecc"
+    },
+    {
+      "path": "Newsletters/November95.html",
+      "counts": {
+        "phone": 5
+      },
+      "before_sha256": "2381210a5eab0e54f859f6e53725db94579bfd46ad13325532e573b7bca6da1d",
+      "after_sha256": "7ad026d4ec8ed050dcffe49f57107ab671abbba71163dba8b9930c38a21bef10"
+    },
+    {
+      "path": "Newsletters/Oct02.htm",
+      "counts": {
+        "email": 6,
+        "phone": 16,
+        "contact-link": 4
+      },
+      "before_sha256": "70a6548321ed60b5d2f560a3dcaac7e079026678379e1522a762ab142a103585",
+      "after_sha256": "5e6efde74ba5f022740157ecf21a5db363cfdae10fc41c8996397cc5c340cef0"
+    },
+    {
+      "path": "Newsletters/October00.htm",
+      "counts": {
+        "phone": 10,
+        "email": 1
+      },
+      "before_sha256": "e7cf86daac5627e84b844f6456426b86f7141ac654dab7e9f28488dfc1d7d8c0",
+      "after_sha256": "66fa14a5759f63b72f4d6c7813332910bea524132918bf6823611aaa62801614"
+    },
+    {
+      "path": "Newsletters/October96.html",
+      "counts": {
+        "phone": 8
+      },
+      "before_sha256": "18853b6796cd6c9b6010324dd0adabd7b21ec4b9b19f44844560ed2a6741b94b",
+      "after_sha256": "2c3116db4ec3e6734cb790ba92c80324b9ec72f89747a1d8c02647e5606aa44c"
+    },
+    {
+      "path": "Newsletters/SLUGS EVENTS JANUARY TO JULY 2013.htm",
+      "counts": {
+        "phone": 8,
+        "contact-link": 6,
+        "email": 6
+      },
+      "before_sha256": "eb528645aa7b308da89e89fc62cae181bfce86a38b30d7ef8699896579001506",
+      "after_sha256": "4da16da23f50820d93caa8e4baf7e66027c230af3f56463eca7434230aa182e9"
+    },
+    {
+      "path": "Newsletters/SLUGS_EVENTS_2011.htm",
+      "counts": {
+        "phone": 10,
+        "contact-link": 11,
+        "email": 11
+      },
+      "before_sha256": "85df75cfa748ec002be997add7b3c3152ce2d2755771d92bf34c7bfaa63cb318",
+      "after_sha256": "98cfab2fe13f0e3c92c9c2a686f525f34c3fc74f60959e8c3847d0a311371d3c"
+    },
+    {
+      "path": "Newsletters/SLUGS_EVENTS_2016.htm",
+      "counts": {
+        "phone": 7,
+        "contact-link": 5,
+        "email": 6
+      },
+      "before_sha256": "46dafa382a258a9911fe188df2afcc6f27fc93d8624d8a3e05866fc9cbe16854",
+      "after_sha256": "c2a8f45fb2be180285c0c5bcc930ab5a7f31e80fb4661522ae777817946b0c69"
+    },
+    {
+      "path": "Newsletters/SLUGS_EVENTS_AUTUM_ 2011.htm",
+      "counts": {
+        "phone": 15,
+        "contact-link": 14,
+        "email": 14
+      },
+      "before_sha256": "06039f9a61659a61c7e0b94e453690d700696199ae0623785190046228099d33",
+      "after_sha256": "41571411e976ef379b15825e85ee2649e94b137c46a98f0074c2ea360c41ab46"
+    },
+    {
+      "path": "Newsletters/SLUGS_EVENTS_AUTUM_ 2012.htm",
+      "counts": {
+        "phone": 6
+      },
+      "before_sha256": "087db407af339eb92fa35e6f46cd09729a1af2f6206b1026b94cddfe1d9a5379",
+      "after_sha256": "c35fa842603ea73053a91cd27df2df77df6b32635554fc344c318cab7f4c6919"
+    },
+    {
+      "path": "Newsletters/September97.html",
+      "counts": {
+        "phone": 9,
+        "email": 2
+      },
+      "before_sha256": "f61a930d12f89ae81a048a29e70b7961b9f6d05215b8c07f97456c43a08e287f",
+      "after_sha256": "c0946b9829252d1cc18e6479dd7342733d01bcde6f4597db6a4c373bcf1642bb"
+    },
+    {
+      "path": "Newsletters/Slugs_Events_Autumn_2013.htm",
+      "counts": {
+        "phone": 7,
+        "contact-link": 9,
+        "email": 9
+      },
+      "before_sha256": "181bf7fa188acc363a232ea87e666a4675065c551828596830d57ef22faad11d",
+      "after_sha256": "b0ee5449264eff157302ca9c06223779b303212d3e837a4d9126afb01f355e13"
+    },
+    {
+      "path": "Newsletters/Slugs_Events_October_09.htm",
+      "counts": {
+        "phone": 10,
+        "contact-link": 18
+      },
+      "before_sha256": "9e73a81a8c5957d57cfcc1d11a77768860096878e3935f49766b7b44f29e3e0c",
+      "after_sha256": "129794565ee068c33498b0da8ec36ccf5e300968312280dd57760887051dd921"
+    },
+    {
+      "path": "Newsletters/dinner02.htm",
+      "counts": {
+        "phone": 7,
+        "contact-link": 2,
+        "email": 2
+      },
+      "before_sha256": "212cfe9bdba8bd25c6b2dee3439278adf35c952170bcb20c7bb507856979490b",
+      "after_sha256": "ee59f7b50d8e371e089aa7a76d4a5869887a8ca471befc56e29b7003dcc60cab"
+    },
+    {
+      "path": "Newsletters/dinner04.htm",
+      "counts": {
+        "phone": 2
+      },
+      "before_sha256": "691218783f434a905a3bc74f8474144fee4df1a65143765ffb0fb43a6aadf23a",
+      "after_sha256": "9024de0d8db51d10e596697c5f5b2163e88d1ea4f3e0c8465201dd006fa2e696"
+    },
+    {
+      "path": "Newsletters/events_AUG_to_xmas_05.htm",
+      "counts": {
+        "phone": 9
+      },
+      "before_sha256": "8dcf53135186d42e9a5d1b58ef859e14dc7d7b1c5a6d868101c6a6e85a4c15d6",
+      "after_sha256": "6ea66ed6e154ba4bfc35b513d2171868680e56f53cab32f11f9e6cc681631a43"
+    },
+    {
+      "path": "Newsletters/events_Nov_08.htm",
+      "counts": {
+        "phone": 29,
+        "contact-link": 3,
+        "email": 3
+      },
+      "before_sha256": "520baf587b3778eafd807588525f6a3e6946ea6f300c9df618db21304a2438c5",
+      "after_sha256": "3f4683c83020ab467dab25893cc9a8fd353c1ff593057a2d95f33718627bd5ee"
+    },
+    {
+      "path": "Newsletters/events_SEPT_06_to_Easter_07.htm",
+      "counts": {
+        "phone": 8
+      },
+      "before_sha256": "dc735770f645de5516ae253b246befbd61821821c2c709ba3eb02d45e41f82ce",
+      "after_sha256": "7d3ae0068f75fd7dcf839b93be69110fc59b769d1fac06d4db0f9477b4ccf6bb"
+    },
+    {
+      "path": "Newsletters/party-web.html",
+      "counts": {
+        "contact-link": 1
+      },
+      "before_sha256": "1e3f2ad387209a1579bbde5a45300d4e03792e1c7c2891bed33899c28cd2c588",
+      "after_sha256": "a90ab00aa1f888b83091a44bec8f5d739e953744379da50190b0538924b81127"
+    },
+    {
+      "path": "Newsletters/rr.htm",
+      "counts": {
+        "contact-link": 1
+      },
+      "before_sha256": "e116c8a6defeb9ce9980a8e6baa1351f9a9eb6d5a832f57073ddc62033bb534e",
+      "after_sha256": "4b3d005aac1ac354642ef73c1df522598e3ee064b256f7fd5038b476480b61a3"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/c09-tresviso.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "6acdb929db9903503dd794dfbbc188b6fd436675843c9d912fd26aabcc3968aa",
+      "after_sha256": "d18d57aa564d7a80ab7cd86d8c92e54829b81126bc4af875ac8f0f56dd607952"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/c15-tresviso.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "8d3dce6d6d4de1f828498647107800fd4cb8dce307630b8c7d83ed004697e2de",
+      "after_sha256": "870f67b713690582435d7c0b432fa89c1745d5ae0e3a8b8f3e56951784438fbf"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/c19-tresviso.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "e6513b25444b45666915765a8de15f91525f7414502f83d32d7ff2a2993eb385",
+      "after_sha256": "b3236c139573330167864212dafe64167b157774f7e9e08d1ac86b8450d9735f"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/c28-tresviso.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "5cd26e0d6bddef566c57d0de16e287c0bb2c453bcc9dd9c6c85daaeb42c986cd",
+      "after_sha256": "e151745afc27ff9532f3d63500ffeb11ead4ce1a6e48e9d9a874d0ab88155b78"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/c31-tresviso.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "7e872e53400e56cefba3346ea570d11494f4a1cd6bcb576919270cd5c9f52941",
+      "after_sha256": "ac2c8b50981316509f1a64d5232e7e3b443d2e6c24f8d1d452682e68a632777c"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/c36-agua86.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "733649194dfc1f674855009edd70b0602517bcef787f6a834b00a0311877c670",
+      "after_sha256": "7f4aae52a1b36e818efdc82fdc073982cbbe73cbeecefd2a67c50868a94d7c09"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/c37-tresviso.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "9e9967175163fac4a441217c369b2c8818fe7bac32e1a216993747eaf7430b31",
+      "after_sha256": "bb212cce45535e0ee45c8cd2754a3244483138c1026af64fd385aecb144b13e5"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/c38-austria.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "a2c40d2fdc7969fc3222fa4c2c1e910e7dd88dc9b1937ed4c1200ab2f22af098",
+      "after_sha256": "872d2a6af36b4a2fccf7f32b41a9c56fc0800e3d6340c87bb3f4958caf5230ac"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/c39-tresviso.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "1b4997962f4ac8dc284bf66d776d9e9fcecdd51c8955de66bd26e45c3c875f6e",
+      "after_sha256": "296c84fb132c03bc28655d2b82d7f45e8a22f4ddba171623eaa133ec2f0b697f"
+    },
+    {
+      "path": "old_luss_pages/Articles/CavesCaving/index.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "529eed883ef843566163bbdd651e822066625ee3145ef853cf79618839e9f164",
+      "after_sha256": "e580bca82962e77a735300e6a3644b4a8283b8994db845bccaf3f9917c3225ba"
+    },
+    {
+      "path": "old_luss_pages/Articles/creg.html",
+      "counts": {
+        "email": 2
+      },
+      "before_sha256": "81b9ee43048cf2f2425d1f9109f7abcd95f6d3b39b96674350ca9b28c2a5bfd5",
+      "after_sha256": "ec983c34636a88ebe0890ced98b6d8ca1337211faaac90aa4f21ae79d7a030b4"
+    },
+    {
+      "path": "old_luss_pages/Articles/daily-express.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "7f128de731185ff9a37436249b918d1cdce8753c127be75bb719027076eac124",
+      "after_sha256": "f832313084690fee3fbc4b5df77f2d2b1181de0805634bcea9bec99ba26954de"
+    },
+    {
+      "path": "old_luss_pages/Articles/index.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "9dc2acc8149e00baea55a3175c58f3de7f9096a243ac83d10c5fb09a051af79d",
+      "after_sha256": "00b2b73734d7bcf8174b4238cda0f560e397d8fb76dc51e71412b9bc1b0215ec"
+    },
+    {
+      "path": "old_luss_pages/Articles/library_books.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "39baf49eca4e388457214634bb6e622e1fda4f5e23b7426ea29b7e76c87ccf19",
+      "after_sha256": "07bd8b268f1545c2facc1e10c7eeb1c4e79fc4577a4df3bf3de206576d87ef14"
+    },
+    {
+      "path": "old_luss_pages/Articles/surveying.html",
+      "counts": {
+        "email": 5,
+        "phone": 1
+      },
+      "before_sha256": "66d0a7d89a38aa1f78b9b924041317bfacc8ec15bbbe947db5fcab2c15970c97",
+      "after_sha256": "3926ba2d22069188772589985e18b616eb74db05f91ee3ed15eb8a04365739c7"
+    },
+    {
+      "path": "old_luss_pages/Articles/tresviso94-a.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "e95481148aff6070e3dee07fa6b87a0943cbaf8cbec02d0e5c53a1cb699eb270",
+      "after_sha256": "3f5894bee0fbf863f127abbd41789b661277b3d12e65bb30962042e13d74e204"
+    },
+    {
+      "path": "old_luss_pages/Articles/tresviso94.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "21f9f87414deb11e4590c4745429fb17442c567413b3ef71a2525444d6beabfa",
+      "after_sha256": "b6b2160e8d53bc0288af14c9f9d6b32fac9cde9abcf11cf91d386340c2c646a8"
+    },
+    {
+      "path": "old_luss_pages/Articles/tresviso95.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "3bfa8f69cdc3f25fb64ff9141837251c36a4e92f6d72a499343e855214d13b9c",
+      "after_sha256": "490a7fd664b4bb1e2a503c45b9de7d762d095385ed11785065c4e8f76ffe952a"
+    },
+    {
+      "path": "old_luss_pages/CaveDatabase/cavepasswd.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "b95adaa0cf6a79c24490603db93bb2b0865e0d593f7798c1e8b85845b09be57d",
+      "after_sha256": "4583c2b153911746069b672f212b35cbb68002f469561506eb51a35495cd1f94"
+    },
+    {
+      "path": "old_luss_pages/CaveDatabase/cavesearch.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "8c1bb876e8fe270036f844099bc88459a1ea99bf5410f143c4d181801c229305",
+      "after_sha256": "fd11566981bfaf4551abad08beb0870c94d28214dffc49e212718299c2923150"
+    },
+    {
+      "path": "old_luss_pages/CaveDatabase/index.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "0d54e45decfd8ce226db51bd3f46e8b47392cb385836048933eb7829648dff7c",
+      "after_sha256": "a4520be55f4cc6007f1cadd13646d4d44545947d4569ce60aebbd29e9e7f3a25"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Algeria/index.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "d54343071c82228ced94a4b9128e62ea79214229d8749ae64f3f6fe8f020c341",
+      "after_sha256": "b023214bcee2cce3d43c1a3092386987e51d8856bac874258249845f036c5f44"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Austria/are87.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "6f62399fdad35b4b0020298b54a6957b9b3e4301f3dea06d01ff5eb50e0013d0",
+      "after_sha256": "38ba83ccf431b1a6bdc9f806bc49e8d1541590cb565d397bdc8ef883014520ae"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Britain/Discover/P5.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "4fb717c5daf4831f8248ec578271e8e6df252bb420623b9ae1dbf48a641dc544",
+      "after_sha256": "85937e21eb56f91df09d45898fc753c5b01c472504295545f2e0a814bf8b0b16"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Britain/Discover/comp.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "838bf90b777e22343eb497db0a9918b7b2d491bf45b366177b480c7e026b251a",
+      "after_sha256": "16ffe16e846a824d6b72d5e71d50d8ae266364c131797ed71de4e31ecc6cae5c"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Britain/Discover/f_waters.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "6578cbe8c2467d7a2b2453441e2af28d7311ee566ea0657dad1e0d50a09f5656",
+      "after_sha256": "fa723e1950b52f5d555fb12a21e753dabdc441e6a60d613240d3090fa928ffdf"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Britain/Discover/index.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "8979f10511fc63afc45d66bb466fc0819297a9e71c2e9b222935b493dec76f40",
+      "after_sha256": "a62e24ad584f2179690bf944df2b6f35f98d7dabae2f39350ca2876428961207"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Britain/Discover/lj_rh.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "920c0308b0e5ffab8b4790bb055691241802abd7b0463888fd7565772bb04006",
+      "after_sha256": "1fd2d82cf91314b917f968dc725b42e9cf3e6a66fd74d97748999db5eb61deb2"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Britain/Discover/p5_80s.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "1afe12b05cc9f8f551a029b18c34fdbf758dd002a283872739fbf53524891c87",
+      "after_sha256": "6ddb353c939809338e7eeff7da86782fd867fbe4a8b6cbdb0541b5c14225fefd"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Britain/Discover/squid.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "d6b0aaba79cf1f6615eaf12b528e581785be224837de05e492921348e5f174a7",
+      "after_sha256": "c6d093d6decb6dbf36f16440bd261e0aa7ec98a01171f80fb15132529b8d030a"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Britain/Discover/template.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "e951a9a7c7cee33ce45af5d429ec462efced83ad2dbf70f372385e60fc6a4e92",
+      "after_sha256": "03dca8bbfa04045dca2d68334e08807efdeff54d5fe97cb27d7598f0735837cc"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Britain/maps.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "ca9ce7d6f8a33f9caf102c4ee2f9ebd3a7406addbed69fed4c864effba32c207",
+      "after_sha256": "02c887f3aecb11d926e4c13b408254ab456d2f9ea06e99a377b8216620ac00a8"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Canada/canada94.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "8b2a742fc2ecb3719c647c6d18d6ceb9c6cce3222faa812799f7935dd51a46f7",
+      "after_sha256": "c4d19756fd980cf84d07908ef17beb2fe74fa24496fe78b7b724069f949f9e57"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/agua.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "ad97a831d7d92ed5511a7f4a9f449746c10aabe5c42f3f5ddef2537070ee7354",
+      "after_sha256": "985a521c562b0b4437aedd19bd99f4ab8f2908e56c1ebd48872af332d74e490d"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/bear.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "20fc22841b18edae68dbd8bb8075f97b35384261f1e0ec8e9e1b0a78855c430c",
+      "after_sha256": "3de97e82671fbcaba30469e32730c9d47b9d961fadb849887f565c4e96e315ad"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/boulderosa.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "9fdcc7cdc9b872e16ccc1cb56addfd47cbcf4ed4a95047dee4f174db8f7e1ddc",
+      "after_sha256": "c70a03b4026e31e761fdb1da1b6035bbdde0e43ce35e4694058d4170557d28ec"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/cheese.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "eabedd5ad87b3d9e48660b9030ccd599540a18687dc9b6dcdbdae716a116cf4a",
+      "after_sha256": "dd5020622eb28869e7ab9e7d9a6f6a423d6aa5c910c2ddd0f79854442c109615"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/flower.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "29433974c17ff3674efe87a94f873a4c446e658bbe379d4a84e629d0349d449d",
+      "after_sha256": "27478652d0b178a451799b3cbe71559545efd065be1c1e55cd461ca038a6f3c2"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/itali.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "a9649d51f9241ec53125248768ef73988f87fb73bad1d4a45210eef1b859fc86",
+      "after_sha256": "a296e19921f1749eab50b4b9e624161657ae9c2080867d5a7bc5bcef31229cdd"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/karen.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "90a5b567dd8d35b69d9a2b0dc6cd1c63f7941f346be697181a736d4057583259",
+      "after_sha256": "4ad2a7a8f0c124bb83c59d4b98c437f8b93d201e4655631ce24cfa26d23d5e6e"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/marniosa.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "6c25f436c0847ac28e052fd75726c7547b51461df493b2c44162118595b3e9db",
+      "after_sha256": "5f5274bd0d0ba0d2250edaa29d524e93cb780ca0f73171c793db614042633ae9"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/sara.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "7de0e845eabd377d0b2ba57294736fe5f000b14df4ac9a25366b262ad17a6bce",
+      "after_sha256": "2d2b538f3f809e4942493ca517ebce3794414ade0d1bbaed00a46ced3e417cb3"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/septrin.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "34b2a8b80b372a822ad5d299eaf0288df2f9894bbaebb60e9f6a4eddc27fbde3",
+      "after_sha256": "95e8d1994a5f5fb75874737d79c984975b399a0ad4aa9bd9c0ffa05000e25452"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/sima55.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "3d070fd512c3b072498c854b8d4b4a4f9c4d8db47798521cf28cdee49ab70938",
+      "after_sha256": "38536a1812a82db7e5323510a2adafbd28b3059153ec1a1aff3fe1dadb87e967"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/sima56.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "4d5f89c9b546e8ceb9d1cfa5cadecf44b2dcfdabb535f22e39c1c44f12b6aa58",
+      "after_sha256": "03803b204e04ae5ff87e99d95045dc9773f2ab883a94ccf7bce54fb30e257cf0"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/t145.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "948eea29f4d9f3d4aec2ad8249503fc83f2d737f0a64fc4ec4232fbf898f136d",
+      "after_sha256": "aef533c7ce21c01edbeadc0f5f2a301ccb3052b3d2cbf06578e0b0c11b96173d"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/t83.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "05a0ada13114feb851bde2388d82ddbfdd979f01849dba0f01ef8cb597e657fc",
+      "after_sha256": "101a221c395cc21964a9d27de95eb968bc99d37cbd820e32129d09a6a7a90d25"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/template.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "ea0b2fe70ac6200910c26ebf0154bf7ee73848317d606b5061fc406e9fcda014",
+      "after_sha256": "3a51904fc1c4d8c5f38056c9f8eeb6e36a5de7b589da483873d77e2d364c5ca7"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Describe/tere.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "4fcd2d658b059eb46602a8462c5db0c805244657c4d8176e9200fe8000398422",
+      "after_sha256": "db049c3efd12596fa43de201077ba2ad1ded04d32da3dc901bc900fa1000a26f"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Reports/journal87.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "586780604a900d8d507a0d62a90c5254cad7d82820b5183f2b4e895e28afda7d",
+      "after_sha256": "aefabaff801f9ec00765a8bfbdd736da5751eef0488b5fbc7d9be0ed13d2b4d1"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Reports/spain96.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "e10924db222256b6d7ab055d2691978393579ad07d56213ecb50b857ed4d8295",
+      "after_sha256": "0fb714d4441d1cac7cf68c7d2e79b831ec89c85e5c6bc9d437bfd35b941fc168"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/Reports/tresviso83.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "b41ea8ae01f4a79a533ce0822c383a46762bdc8273d2b7a247580b58f552a7d8",
+      "after_sha256": "b94cf873b0906bd2a9bbf5bad1f04c95f4d398e2ccaa1433607f52c4e14faca3"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/cavelist.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "c393569c0ca4900f41ac06f577dc3d61afc96ff8164a4c0dec3207035e50e384",
+      "after_sha256": "1265633040067e23cbef9985df8feced5f51c8abdf02e4d0c8e39be0798a1334"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/describe.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "f0bedcf51c98dca0cb041ce0a8681602ea248456d69dcf214ecf95d43fb18529",
+      "after_sha256": "b4fd5173badc6384e2ac8a2f75c4f6544eda430eab9a02b72be962b01d29254a"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/frenchlist.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "ce3bb8440c27cbe55a741eae8f8ba09b2762bac7260e29f5aec7b0330b22bd39",
+      "after_sha256": "b6918ae5c11cf2e7c8e896476bc2146f4cb08b8494ed117c9efc6cb24a620b3e"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/location.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "0902a84449d6c65093004ccb8ee23f8bcb37dd1b1dbf18da580ee14485fb7c88",
+      "after_sha256": "a68097ce03b70d5611b9fae46667ade371bc741d378b76d75c2a549ee487eccd"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/maps.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "63241f2e95c04d4d34805a51c28c6bbb039434a2e0367b8fd55ac8c4d8314ab5",
+      "after_sha256": "ef9fddc18d06de04e18744b21c842fee1be9b208b133516138be04eb9d433337"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/reports.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "45317f9521abb554252e1a41db888c018ab23db1805d7b118dbdfd313be34ea0",
+      "after_sha256": "b8dc45d2d5fe36e3b58ee3807df88d64385102d2e372a6de62df0d81f73bacd7"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/surveys.html",
+      "counts": {
+        "contact-link": 2,
+        "email": 1
+      },
+      "before_sha256": "15b2511aab75e5190849cf4dcfb5f99f3359fbeb2476c3c4cc20873db835262f",
+      "after_sha256": "8ed20f1155d66df427449e4cbca158126e8fa0ea8692a18bef64668736c15d33"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/tackle.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "2e32a4a5eb8e11ed87420afb1160fb62e55945297c642385d6aa9abf00bb8779",
+      "after_sha256": "0138a73eced0c29a6d40cc2cfdfcc957b073b20aa6599e91869858fc121fac70"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/template.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "89d1f59b793b1a3d12288cd921beb3933de6291f26bbba9a32344bb1d3916ca5",
+      "after_sha256": "6c03b58416e3a983fa2fc32cff14e2236daf85ae7cbb4071ee522f18448a10d9"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/tresviso98.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "f94ae54c29d7f421436f1e76946deea4ba669d81d23cc9d221120becb6f3c0c9",
+      "after_sha256": "fc6b9336e24500ecba8ae5ed2f647acf25390860adfe7a4bf95d03a2f12b60f1"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Spain/years.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "89f731b12129e664e965abbb21c9be54c62d58d91c82fcb5219e9e05490c5869",
+      "after_sha256": "f61c48ded89567bfdfb5668c7dd90456cd8acdbdd9ba510bde6a8a46e0fd4a0c"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Turkey/geology.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "ffe977074b8d49cc4bc06ce2ff72747f5e228faa11c24d49a3f752dd5ebc9c0c",
+      "after_sha256": "dfeff65ac41176b84caea279ce3eee31f12c1ab964fde3dd9ee82feb10facff2"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Turkey/short90.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "bd9706239b9cb0f40a207a75458935e8eea901eb7bd4dabcf2100d07c7714da2",
+      "after_sha256": "a68df1937921cafd10ae84d95ef0de5ea1ab5444ceb11bb274030211d536a343"
+    },
+    {
+      "path": "old_luss_pages/Exploration/Turkey/turkey90.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "b0bc06d9fc8570b9784790824caac0ee9f740d9d5733626095af38134ce929c7",
+      "after_sha256": "4ddc01a9156c07c64da54a11f45cba68e0e4bb98eaaeedc3e25234ca4dbd15c9"
+    },
+    {
+      "path": "old_luss_pages/Newsletters/nov95.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "247957b7c609bc680c916d0439846a7ea8a56ebd1628cce3bf2a7c1a4b328723",
+      "after_sha256": "5901932053705656adfe1af63ac17e5f294ce035dee295dff30449018de26070"
+    },
+    {
+      "path": "old_luss_pages/Newsletters/nov96.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "8e80d381d20b3cb5e05c092d5d23e5055335a138938601a1d7ed9986c632dea2",
+      "after_sha256": "695bc09aacb906fb91ffb848150fa58a182d7e13aa106fc863321e2761e8f2a1"
+    },
+    {
+      "path": "old_luss_pages/Newsletters/oct95.html",
+      "counts": {
+        "email": 2
+      },
+      "before_sha256": "1b87d92a52bf0cd67359d0438f2f680d83d04ab6db35783c8106e6b2b6baefed",
+      "after_sha256": "d8f13a5547beb460c81c82bb91cfbec4fd80ec1a90d8a843c519bfd77f30df03"
+    },
+    {
+      "path": "old_luss_pages/Newsletters/oct97.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "c8d27ff0de3a2f44a826b8b32999d2f11ff5d1619295ddaf4169427b08bd79b9",
+      "after_sha256": "10d3248234f76a69e0b80b13a787e6a9eb951468372d1cef937b71ec4597af76"
+    },
+    {
+      "path": "old_luss_pages/Not used/Slugs/Newsletters/May96.html",
+      "counts": {
+        "phone": 8,
+        "email": 9
+      },
+      "before_sha256": "c27689359c2810ef4826afa766bc0036929a8b29b7753dd41d060a267c98e267",
+      "after_sha256": "5f1229ed7d8ae576bb5a1e22122bd063a4a328ce4cefecd8842c293326a2b576"
+    },
+    {
+      "path": "old_luss_pages/Not used/Slugs/Newsletters/November95.html",
+      "counts": {
+        "phone": 5
+      },
+      "before_sha256": "f02b6a181b110a234dcd309d2837dad82db5c0d6c5cc9fe90bac83f8397a38b1",
+      "after_sha256": "6d34dc98439e238f5dd7d7d30c75324d013d3152fed5db439df45f7b6bb46344"
+    },
+    {
+      "path": "old_luss_pages/Not used/Slugs/Newsletters/October96.html",
+      "counts": {
+        "phone": 8
+      },
+      "before_sha256": "69f126b32774af39d3debbbb947ff4346e2ee4f5025ab7670aa482d5394dcfeb",
+      "after_sha256": "635b0d8d3d8beea429aa575ac4afe043e06ad627bcf04da18d35a941339f1ebe"
+    },
+    {
+      "path": "old_luss_pages/Not used/Slugs/Newsletters/September97.html",
+      "counts": {
+        "phone": 9,
+        "email": 2
+      },
+      "before_sha256": "00747dad2681d1bd8a166453105982d6c32fefe332ddb587b10897225b5b27b2",
+      "after_sha256": "04cde8882f247ca4aed0b46b28039dce1be31c907f9f66eab53bf639efd4a19c"
+    },
+    {
+      "path": "old_luss_pages/Not used/Slugs/Newsletters/index.html",
+      "counts": {
+        "contact-link": 1
+      },
+      "before_sha256": "3cb77373dbff24e478fb7968228643431af4880d41b2cb057f8963ba6c01fa38",
+      "after_sha256": "c279598ab4f4ae17d510eb5fe04cd61dea5b2936cc5a3aa54bacb6080b40d62d"
+    },
+    {
+      "path": "old_luss_pages/Not used/Slugs/Photos/index.html",
+      "counts": {
+        "contact-link": 1
+      },
+      "before_sha256": "3924bec333408d56972404c0388fe4b65fb88bc71a5d7bcb3b75714a1f7dbfe0",
+      "after_sha256": "50decdf5a9fb25f9562141660dde90b118b79e30add324f32950b6461882232a"
+    },
+    {
+      "path": "old_luss_pages/Not used/Slugs/about.html",
+      "counts": {
+        "phone": 1,
+        "contact-link": 1,
+        "email": 11
+      },
+      "before_sha256": "cce57740507cd1ca73cbec886f5c6c8ce3cd093e580120e66453545c85f48de8",
+      "after_sha256": "b7cea0c5cf4f5509073c4133a0cd6e7bbcd3ffad269abae19fd6af3e81f01fad"
+    },
+    {
+      "path": "old_luss_pages/Not used/Slugs/index.html",
+      "counts": {
+        "contact-link": 2,
+        "email": 1
+      },
+      "before_sha256": "3fea7084ae5b147db97417ee302fdf406f63537cb50a1ed8997faed488d8fe20",
+      "after_sha256": "d26dfcef7c2aa24709f2c72f959a14d715927c331c4d0fbc93e78796ba868bb9"
+    },
+    {
+      "path": "old_luss_pages/Not used/Slugs/oddsand.html",
+      "counts": {
+        "email": 6,
+        "phone": 4,
+        "contact-link": 1
+      },
+      "before_sha256": "7edbb40c56e750c914c693e9968fa45cce9d024be4105d6987e578cc4bb08d3c",
+      "after_sha256": "188b65fc1ee420938ac28d80a4a0b60849b19cc3f6579ae6fda25048bb3ac70a"
+    },
+    {
+      "path": "old_luss_pages/Notices/add_event.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "6f80c2600721c43379fecf1626620dc06667fd85c37504a067688e58741addda",
+      "after_sha256": "a9be48e753615271e19217922319222ffc6ac84ad316449dbc188938562c38de"
+    },
+    {
+      "path": "old_luss_pages/Notices/index.html",
+      "counts": {
+        "contact-link": 2,
+        "email": 2
+      },
+      "before_sha256": "9ce239daf4d0ca52eccc3a9ea0a944e41f6dae51c27544923bbc2f469fc6dec8",
+      "after_sha256": "87f7f62c21b028ddf3bbae246e15dbcb4f689723b7db6841c6ce0db7cd22713f"
+    },
+    {
+      "path": "old_luss_pages/Notices/luss_exec.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "31a46f316ee6e6fc7babcd515c187d4d7f6a8427b866f43f4bf2268ed5da62bb",
+      "after_sha256": "ede7a490b95a2b3addad15735229d68095d99695f5cc9d5ac562ec003cfaee04"
+    },
+    {
+      "path": "old_luss_pages/Notices/triplist.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "87194a04055182b3155967ba4629430d0480c507648d4c4300ee246eadfb208f",
+      "after_sha256": "eca8ddcb15e2903d682798d00f1f9dcf910b4395555c5de8f7e9fb6f1c0ab28e"
+    },
+    {
+      "path": "old_luss_pages/Organisations/index.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "876195f3599e5d91d1b7634c3c92f63904e426621c2a5c9fb248feba61ade04d",
+      "after_sha256": "8e95a42c3097b3d09b2649d491e317305aadadb454cfc67246dd279345e617fb"
+    },
+    {
+      "path": "old_luss_pages/Pictures/Geoff/diary1.html",
+      "counts": {
+        "contact-link": 2,
+        "email": 2
+      },
+      "before_sha256": "73cca5fcd104df71557064482f4621217b6f37b00a0e665db55523c0aa88c212",
+      "after_sha256": "fe79821595a6441a97f9dc1cc380652758b0e20f1025ebefa0a50b40417a4e1d"
+    },
+    {
+      "path": "old_luss_pages/Pictures/Geoff/diary2.html",
+      "counts": {
+        "contact-link": 2,
+        "email": 2
+      },
+      "before_sha256": "a9dabd88508064b9f0a586b9ac1c63723aaa7a9d148e79ceaff88fab86e2bd90",
+      "after_sha256": "727aca7e538db1e58fa47e9ea1ffbbb06f279b6468ea4c41e98616b0d50b5d3f"
+    },
+    {
+      "path": "old_luss_pages/Pictures/Geoff/diary3.html",
+      "counts": {
+        "contact-link": 2,
+        "email": 2
+      },
+      "before_sha256": "fe2b3a480411e335da55ffb09ee0fa3d4d6dec984f11d9afced238598feceb6f",
+      "after_sha256": "72d2343699e4e74376484aae2b68b415140e29fe3f00d2f25acb118633b06c7e"
+    },
+    {
+      "path": "old_luss_pages/Pictures/Geoff/diary4.html",
+      "counts": {
+        "contact-link": 2,
+        "email": 2
+      },
+      "before_sha256": "6aa8a5c2e145eeb5f8a5d969432617ce24c07fc9e50306becb54e59bbecc5455",
+      "after_sha256": "037506f3b29693886766a7c77f3a0d2e77ee16a91175fc77127a0f54accb18d8"
+    },
+    {
+      "path": "old_luss_pages/Pictures/HaggGill/index.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "38e6453abd14ee631ac03133c7519ca3a1bf898af100367bafce75357fbbfbb8",
+      "after_sha256": "acef48783394b3ae34544dd5c5df3df1d73cf2e777e552df6892c8b7f59db49d"
+    },
+    {
+      "path": "old_luss_pages/Pictures/IrebyFell/index.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "31e183923f837257cfb686ce861c68baed7116fbaac54a12cc0c78c40f18a02a",
+      "after_sha256": "a5ab1472c43133e26b4064d0ff5dc892491168c3ed3c78c2455a958aa4fd40e2"
+    },
+    {
+      "path": "old_luss_pages/Pictures/MarbleSteps/index.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "4912f3c8c8f68fca3fd419a72afe6071601343e737ea96b14671912a95e0d21c",
+      "after_sha256": "5ec052ee0fe11903902b28d59af81f9e11ba78a38a0288132abe4cf56b0f3e14"
+    },
+    {
+      "path": "old_luss_pages/Pictures/Other/index.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "5d3ad13e95073b70c20f816256ee91ffa95332b84ed266f8eabdafbff2149f9d",
+      "after_sha256": "e9ae3b98fcbc76dbcb8687df17f965d060adbac7512a502a14a76f163fd3ea22"
+    },
+    {
+      "path": "old_luss_pages/Pictures/Spain94/index.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "a6fa9be7f9a5f71c3f63f05206ea6f37330a8891cc04a54fb0f29ff93d30bd29",
+      "after_sha256": "e8cc4d234616228184e28b188eaa7c907c97cc2482a322f33005251e3b4377a4"
+    },
+    {
+      "path": "old_luss_pages/Pictures/Yorkshire/index.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "5593652fa47876858e634cd78d463f722e522cbc7d40f928d042238f14d53e1c",
+      "after_sha256": "757cdebd7c2887b63577eca5ab7adfd8d8fbe04af280c6095b53fc24f4af4f85"
+    },
+    {
+      "path": "old_luss_pages/Pictures/index_old.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "d23217a3419c495946b3a587d3a3249e03267b532f96c2e5134be2d052883e1b",
+      "after_sha256": "ab41d651d9cf20dbb63fb1e20c8ddfd51b24656923dc47536030f73b15b31657"
+    },
+    {
+      "path": "old_luss_pages/Trivia/Songs/index.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "fd7341ad40005778f6aab0f8366ed579f2a588a6d9fc596a90c0762abce5e13f",
+      "after_sha256": "d48871d2b13a3e591d22ecf9735560239660dfcdaa9577bc52fd55ac57aefc8b"
+    },
+    {
+      "path": "old_luss_pages/Trivia/index.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "bd11dd55dcc3b763e4de6fed63097a2ab61148e1c24624a591636e343e0fbb49",
+      "after_sha256": "c17f441ca9d0238af803ce0eea3e9889fa72d808b7864099c52b429160baa85e"
+    },
+    {
+      "path": "old_luss_pages/Trivia/luss-gear-markings.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "1a05064023903bcf6ea51750bae8ec051f4866a1194d9a6be7a7ad8cb2feafcd",
+      "after_sha256": "32e99be2b7439a9a68b3bd107c49b587293459c54f993cb84b5eb9046cb8b3b7"
+    },
+    {
+      "path": "old_luss_pages/Trivia/members.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "837c1e213438720c86e49101fca88006b51a06f19f480ef425771ded13b50b8a",
+      "after_sha256": "836be3cfd5c155041580dc4278238b3edef6a77e1628c949de3b73b654355380"
+    },
+    {
+      "path": "old_luss_pages/WWW/Search/topic9.txt",
+      "counts": {
+        "email": 2
+      },
+      "before_sha256": "081290ed74a30893372c31fdcf070f37b271ed67cbbed39734a406c6ee62ecd6",
+      "after_sha256": "f040c1970405173d10c049fb27b498086bbceee832694255e694618dcdde3288"
+    },
+    {
+      "path": "old_luss_pages/WWW/Search/topiclist9.txt",
+      "counts": {
+        "email": 2
+      },
+      "before_sha256": "081290ed74a30893372c31fdcf070f37b271ed67cbbed39734a406c6ee62ecd6",
+      "after_sha256": "f040c1970405173d10c049fb27b498086bbceee832694255e694618dcdde3288"
+    },
+    {
+      "path": "old_luss_pages/WWW/mailing.html",
+      "counts": {
+        "email": 3
+      },
+      "before_sha256": "083c8872a3605453a6b05b4ff797bbf7090fa32d6433d920be2440c73005c4f8",
+      "after_sha256": "97d7a6f122021d95410e3eba5360fe947e416e756817ca13ec1be778053f3649"
+    },
+    {
+      "path": "old_luss_pages/Weather/index.html",
+      "counts": {
+        "contact-link": 1
+      },
+      "before_sha256": "7a3e106d3a428e11f155b5a0f4cbc1f57c9517b1cfb32a7c0aff7e38bb9eff55",
+      "after_sha256": "270322c56e5172b8e84d04867d548a6e4ef5a41b2e804ec156eee2642c239452"
+    },
+    {
+      "path": "old_luss_pages/contact.html",
+      "counts": {
+        "email": 2,
+        "contact-link": 1
+      },
+      "before_sha256": "51741ce254f2360015a82be1b63d8e24f9635bf31e465133b863e36f6eb07375",
+      "after_sha256": "d3d07373e53ec656b28d8ac27d406c6d9887acca344b9572c35fe6a5206f9047"
+    },
+    {
+      "path": "old_luss_pages/index_list.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "b20cf9f9d68e979ef938c9d00a2073190aaf0b2ccd1a488bc9540f9bd1ab8eea",
+      "after_sha256": "b65b47cf7b321850060febcd8964010cde2dd29edccdb0894b8c6bee159a3b6b"
+    },
+    {
+      "path": "old_luss_pages/log-graph.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "d104d6d71ae39bb1dd1508f05de310c8db26c687b0daa7d2b39f8e04aea814f8",
+      "after_sha256": "dc916b62dd4fac2dc179b32c6537691e4789cf447c6589be8eef1c01393dbd9b"
+    },
+    {
+      "path": "old_luss_pages/log-luss.html",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "bae59886dfd98c4be433118ecb6908425463333d67b0a997a75e3996377d3a01",
+      "after_sha256": "6832859aa6a655bd7276a84985d69ad6c45da54645db4db72619363677d75a81"
+    },
+    {
+      "path": "old_luss_pages/tail.html",
+      "counts": {
+        "contact-link": 1,
+        "email": 1
+      },
+      "before_sha256": "7739d6198a6ef0f26e941d7475bd1feb0e15937918ff0e078bc2077176539c53",
+      "after_sha256": "1518f9c1bc028cb7b8651c255cf5d2d527a6b6161aaeeeff640675454cafcc35"
+    },
+    {
+      "path": "Newsletters/Aquarius2.pdf",
+      "counts": {
+        "email": 1
+      },
+      "before_sha256": "587499dc86ca80fb2756ca841d3b5e7e06cd33bbafe3e0744142fe8ea8192a46",
+      "after_sha256": "a76005af1b1c03256f17632b384d1f465d19428961113d74be5465e23c1c90c7"
+    },
+    {
+      "path": "Newsletters/SLUGS_EVENTS_2016.docx",
+      "counts": {
+        "email": 11,
+        "phone": 7
+      },
+      "before_sha256": "b355d61b457fcf82bdb782bd90ade246dc7b43c81a704092f439ad66f3c1509f",
+      "after_sha256": "327380e9ca4588885a9476cd126d703cdccc48c4858dbfaf8e14e5e08055a901"
+    },
+    {
+      "path": "Newsletters/SLUGS EVENTS  November 08.doc",
+      "counts": {
+        "email": 6,
+        "phone": 10
+      },
+      "before_sha256": "2d30120c776dbc3bcd1bfbfc0d390b89b1d3eead36bbd1fb99e368af93f5cff8",
+      "after_sha256": "000cef51adadc8e576ac40638c522bafc1c3c565b6defc5924f6cefabd4808e4"
+    }
+  ],
+  "remaining_candidates": [],
+  "notes": [
+    "Backups are private and outside the website.",
+    "Original website outside /new remains unchanged.",
+    "Archive photographs are not subject to a full OCR scan."
+  ],
+  "restored_image_links": [
+    "Events/16_04_Sawmill_Cottage/index.html",
+    "Events/16_04_Sawmill_Cottage/slides/!cid_195D58F4FA5549F1B7DAF7EFC77E0E31@DavidPC.html",
+    "Events/16_04_Sawmill_Cottage/slides/P1010267 edit 3.html"
+  ],
+  "publication": {
+    "public_site": "https://slugs.org.uk/new/",
+    "nas_checksums_verified": true,
+    "public_checks": [
+      {
+        "path": "Newsletters/07May.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/Apr04.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/April99.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/December00.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/June01.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/Mar02.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/Mar03.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/Mar07.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/May96.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/Nov2001.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/November95.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/Oct02.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/October00.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/October96.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/SLUGS EVENTS JANUARY TO JULY 2013.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/SLUGS_EVENTS_2011.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/SLUGS_EVENTS_2016.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/SLUGS_EVENTS_AUTUM_ 2011.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/SLUGS_EVENTS_AUTUM_ 2012.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/September97.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/Slugs_Events_Autumn_2013.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/Slugs_Events_October_09.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/dinner02.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/dinner04.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/events_AUG_to_xmas_05.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/events_Nov_08.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/events_SEPT_06_to_Easter_07.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/party-web.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/rr.htm",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/c09-tresviso.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/c15-tresviso.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/c19-tresviso.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/c28-tresviso.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/c31-tresviso.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/c36-agua86.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/c37-tresviso.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/c38-austria.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/c39-tresviso.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/CavesCaving/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/creg.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/daily-express.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/library_books.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/surveying.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/tresviso94-a.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/tresviso94.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Articles/tresviso95.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/CaveDatabase/cavepasswd.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/CaveDatabase/cavesearch.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/CaveDatabase/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Algeria/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Austria/are87.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Britain/Discover/P5.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Britain/Discover/comp.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Britain/Discover/f_waters.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Britain/Discover/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Britain/Discover/lj_rh.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Britain/Discover/p5_80s.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Britain/Discover/squid.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Britain/Discover/template.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Britain/maps.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Canada/canada94.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/agua.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/bear.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/boulderosa.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/cheese.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/flower.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/itali.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/karen.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/marniosa.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/sara.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/septrin.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/sima55.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/sima56.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/t145.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/t83.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/template.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Describe/tere.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Reports/journal87.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Reports/spain96.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/Reports/tresviso83.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/cavelist.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/describe.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/frenchlist.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/location.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/maps.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/reports.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/surveys.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/tackle.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/template.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/tresviso98.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Spain/years.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Turkey/geology.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Turkey/short90.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Exploration/Turkey/turkey90.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Newsletters/nov95.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Newsletters/nov96.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Newsletters/oct95.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Newsletters/oct97.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Not used/Slugs/Newsletters/May96.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Not used/Slugs/Newsletters/November95.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Not used/Slugs/Newsletters/October96.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Not used/Slugs/Newsletters/September97.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Not used/Slugs/Newsletters/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Not used/Slugs/Photos/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Not used/Slugs/about.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Not used/Slugs/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Not used/Slugs/oddsand.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Notices/add_event.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Notices/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Notices/luss_exec.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Notices/triplist.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Organisations/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/Geoff/diary1.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/Geoff/diary2.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/Geoff/diary3.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/Geoff/diary4.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/HaggGill/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/IrebyFell/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/MarbleSteps/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/Other/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/Spain94/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/Yorkshire/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Pictures/index_old.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Trivia/Songs/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Trivia/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Trivia/luss-gear-markings.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Trivia/members.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/WWW/Search/topic9.txt",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/WWW/Search/topiclist9.txt",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/WWW/mailing.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/Weather/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/contact.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/index_list.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/log-graph.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/log-luss.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "old_luss_pages/tail.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/Aquarius2.pdf",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/SLUGS_EVENTS_2016.docx",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Newsletters/SLUGS EVENTS  November 08.doc",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Events/16_04_Sawmill_Cottage/index.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Events/16_04_Sawmill_Cottage/slides/!cid_195D58F4FA5549F1B7DAF7EFC77E0E31@DavidPC.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      },
+      {
+        "path": "Events/16_04_Sawmill_Cottage/slides/P1010267 edit 3.html",
+        "status": 200,
+        "redacted_bytes_verified": true
+      }
+    ],
+    "original_site_untouched": true
+  }
+}

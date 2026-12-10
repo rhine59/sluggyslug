@@ -1,0 +1,11 @@
+# Contact redaction — 10 December 2026
+
+Scope: live `/volume1/web/slugs/new` only. A local private snapshot was taken, contact-bearing files were staged and verified, and only those files were copied back. Original site files outside `/new` were not written. The backup contains unredacted details and is deliberately outside Git and the public website.
+
+140 files were updated: 135 HTML pages, two text files, one DOCX, one legacy DOC and one PDF. Contact text is replaced with `###`; website mailto/tel links are neutralised. The HTML pass handles character entities and contacts split across formatting spans, while retaining the intervening markup. DOCX content/relationships were inspected, the legacy DOC was regenerated from redacted content, and PDF contact text was removed with a real redaction rather than a visual overlay. The changed document pages were rendered for review. Three image-only obituary pages were additionally OCR-checked and yielded no contact candidates. Archive photographs were not subject to a full OCR pass.
+
+`patterns.py` records the detection rules and HTML/URL entity decoding used for this change. Its illustrative test addresses use the reserved `.invalid` domain. The rules cover conventional emails, UK national numbers, international + prefixed numbers, and shorter numbers following explicit phone labels. Pattern matching is not a guarantee against all unusual spellings, obfuscation or image text: review new content before publication.
+
+A second pass inspected the text-readable pages and downloads and found no remaining candidates. All 140 redacted files and three restored image-link pages were checksum-verified over SSH and fetched successfully from the correct public site, `https://slugs.org.uk/new/`. Image content-ID filenames containing `@` are preserved rather than mistaken for email addresses. See `reports/contact-redaction-2026-12-10.json` for paths, hashes and results, with no removed contact values.
+
+Repository `website/new` snapshots and their file manifest reflect the redacted content. Original snapshots and previous Git commits were not rewritten: this was a live `/new` content change, not a Git history purge or a change to the preserved original site.

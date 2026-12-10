@@ -41,3 +41,9 @@ The runnable tests and an Actions workflow template are included. The template i
 All 19 months listed in the source blog's Blog Archive were fetched and reconciled against its complete 28-post feed. All 28 full report bodies and 508 image resources are now local under `/new/blog-reports`, with an all-reports index and 19 publication-month indexes. Existing Events entries remain in the same event-date order; the 28 external post destinations now link to local copies, and a Blog Archive index link is available in Events. Original post/month source links remain available.
 
 Validation preserved all 28 post texts and all 100 Events entries, checked uploaded file hashes, and passed all 557 public HTTPS page/image checks. The original website outside `/new` was untouched. The repository reference check passed 52,012 local references. Photographs remain NAS-only with restoration metadata; the import coverage/publication report and repeatable tools are included in Git.
+
+## Contact redaction — 10 December 2026
+
+Email addresses and phone numbers detected in `/new` were replaced with `###` in 140 files, including three downloadable documents. Contact links were neutralised, uploaded hashes verified, and local references checked. No residual candidates remained in the text-readable file pass; scanned obituary pages were OCR-checked, but archive photographs were not comprehensively OCR-scanned. A private pre-change backup stays outside the website and Git. The original site outside `/new` was unchanged.
+
+Public HTTPS verification passed at the canonical address `https://slugs.org.uk/new/`: all 140 redacted files and three image-link pages were checked against their expected bytes. Image filenames containing content IDs with `@` remain intact. The detection rules, focused tests and value-free verification report are committed; original snapshots and Git history were not purged.

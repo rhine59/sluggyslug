@@ -6,8 +6,8 @@ Updated 15 November 2026. This guide records connection details, not passwords o
 
 | Service | Address | Access |
 | --- | --- | --- |
-| Original public website | https://slugs.granvillehouse.synology.me/ | No login |
-| Reorganised website | https://slugs.granvillehouse.synology.me/new/ | No login |
+| Original public website | https://slugs.org.uk/ | No login |
+| Reorganised website | https://slugs.org.uk/new/ | No login |
 | Visual editor | https://slugs-editor.granvillehouse.synology.me/ | HTTPS and initial account setup confirmed by the owner |
 | Synology administration | https://granvillehouse.synology.me:4001/ | NAS administrator login |
 | External reports blog | https://slugsreports.blogspot.com/ | Public external website |
