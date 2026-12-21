@@ -1,5 +1,7 @@
 # SLUGS editor
 
+For step-by-step instructions for contributors and administrators, see the [full editor user guide](EDITOR-USER-GUIDE.md).
+
 Visual page editing with VvvebJs, plus a Flask/Waitress service for individual logins, uploads, permissions, backups and conflict detection. Built for the existing SLUGS HTML archive; no database migration of the website is required.
 
 ## Container

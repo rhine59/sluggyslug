@@ -1,5 +1,7 @@
 # Deploy or rebuild on Synology
 
+For day-to-day use and creating editor accounts, see the [full editor user guide](EDITOR-USER-GUIDE.md).
+
 ## Prerequisites
 
 - Synology Container Manager / Docker Compose.

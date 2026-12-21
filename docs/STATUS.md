@@ -47,3 +47,7 @@ Validation preserved all 28 post texts and all 100 Events entries, checked uploa
 Email addresses and phone numbers detected in `/new` were replaced with `###` in 140 files, including three downloadable documents. Contact links were neutralised, uploaded hashes verified, and local references checked. No residual candidates remained in the text-readable file pass; scanned obituary pages were OCR-checked, but archive photographs were not comprehensively OCR-scanned. A private pre-change backup stays outside the website and Git. The original site outside `/new` was unchanged.
 
 Public HTTPS verification passed at the canonical address `https://slugs.org.uk/new/`: all 140 redacted files and three image-link pages were checked against their expected bytes. Image filenames containing content IDs with `@` remain intact. The detection rules, focused tests and value-free verification report are committed; original snapshots and Git history were not purged.
+
+## Public editor availability — 21 December 2026
+
+The public editor at https://slugs-editor.granvillehouse.synology.me/ was checked over certificate-validated HTTPS. Login and health returned 200, initial setup returned 404 and unauthenticated file access returned 401. See [the full editor user and account setup guide](EDITOR-USER-GUIDE.md).

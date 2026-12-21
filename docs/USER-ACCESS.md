@@ -55,7 +55,7 @@ After HTTPS is working, open https://slugs-editor.granvillehouse.synology.me/set
 1. Sign in to the editor as an administrator and open **User accounts**.
 2. Create a separate account for the person and choose the editor role.
 3. Set the permitted folder to `new` to limit changes to the reorganised site. A blank permitted folder permits access to the full website root.
-4. Share their login privately along with the editor URL and [editing guide](EDITOR.md).
+4. Share their login privately along with the editor URL and [full editor user and account setup guide](EDITOR-USER-GUIDE.md).
 5. Disable their account when access is no longer required.
 
 An editor administrator can reset another user's password through User accounts. For lost NAS or SSH access, contact the NAS owner. Preserve the private `slugs-editor-data` volume: it contains accounts and revision history.

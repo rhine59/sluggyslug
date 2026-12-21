@@ -40,7 +40,7 @@ python3 scripts/package-editor.py --output dist/slugs-editor-container.zip
 ./scripts/rebuild-editor.sh
 ```
 
-[Full rebuild, setup and tests](docs/REBUILD-SETUP-TEST.md) · [Deploy on Synology](docs/DEPLOYMENT.md) · [Architecture](docs/ARCHITECTURE.md) · [Editor guide](docs/EDITOR.md) · [Test harness](docs/TESTING.md) · [Security and recovery](docs/SECURITY.md)
+[Full rebuild, setup and tests](docs/REBUILD-SETUP-TEST.md) · [Deploy on Synology](docs/DEPLOYMENT.md) · [Architecture](docs/ARCHITECTURE.md) · [Full editor user and account setup guide](docs/EDITOR-USER-GUIDE.md) · [Technical editor reference](docs/EDITOR.md) · [Test harness](docs/TESTING.md) · [Security and recovery](docs/SECURITY.md)
 
 Credentials, SSH keys, account databases and private revision backups are not part of this repository. Website photographs and documents retain their existing contributor copyright notices; no blanket licence is assigned to the archive. Third-party editor licences are included alongside their code.
 
