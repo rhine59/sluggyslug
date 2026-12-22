@@ -77089,8 +77089,8 @@
     },
     {
       "path": "events.html",
-      "size": 40746,
-      "sha256": "4f11a5ae9fa35ed75833ccb75396261912f2346238cb23dcb4d42e8401b43e4f"
+      "size": 40780,
+      "sha256": "15d32f44ad66e2399de0a6371797d3586754a853fd0261024b707d6d16f1178a"
     },
     {
       "path": "events2017.pdf",
@@ -77099,8 +77099,8 @@
     },
     {
       "path": "history.html",
-      "size": 7009,
-      "sha256": "54e2e50db169f362f79c458c62bb606b031b48ed5170f8d2cd467fc1e61368bc"
+      "size": 7043,
+      "sha256": "47844ef14c0f658fb270420659d8e2452ba2db6ff13565bfcbcf9f6a0e1745b6"
     },
     {
       "path": "images/13julybernies/default.htm",
@@ -100554,13 +100554,13 @@
     },
     {
       "path": "index.html",
-      "size": 6405,
-      "sha256": "a1d54c45f2d08cf90dd56e816aad5460a1ebe7368996352e4ccb1247fda9e89c"
+      "size": 6439,
+      "sha256": "40dbc3daaf2ec3ce262e4ed65451da99d384386c08d3b07e8fd9900284609907"
     },
     {
       "path": "link-repair-report.html",
-      "size": 6429,
-      "sha256": "0c9d9461049ca49b73bd03bb2045ffc3650807cfe84399bdc867ab11e18c6d46"
+      "size": 6463,
+      "sha256": "bfcfe3c95d6037c55cf0536b7ea3e4fa0d5a60a60d124aa487764403f624cf50"
     },
     {
       "path": "link-repair-report.md",
@@ -100574,8 +100574,8 @@
     },
     {
       "path": "newsletters.html",
-      "size": 16189,
-      "sha256": "c70afa731476c95ee9c1f12777222d82c2ec7c91f077520418f6bd588a3cfc58"
+      "size": 16223,
+      "sha256": "b4f9e5cd317b512adea554692b4114a7c5e74a98b8c5aa608fc4d1b2196b4503"
     },
     {
       "path": "oddsand.html",
@@ -105474,13 +105474,13 @@
     },
     {
       "path": "people.html",
-      "size": 5247,
-      "sha256": "077c86836d0ae8be453f66bf1844455552d136c7c4d44a5f8e1f691a340dee70"
+      "size": 5281,
+      "sha256": "7cb712ffc879bb21ee53051675bb7cc1c77693032e12f42e3cf204ac12b2d216"
     },
     {
       "path": "photos.html",
-      "size": 17595,
-      "sha256": "0cc2a268f52e5a3eb8280ebdc7d9e5e50a890b2c536b3662d3d976f9cad2a791"
+      "size": 17629,
+      "sha256": "42d51bde02c751ded0f93b0fc5976dbcdd2ed410b181e3f7345f35983c46d300"
     },
     {
       "path": "photos20210221.html",
@@ -105489,8 +105489,8 @@
     },
     {
       "path": "search.html",
-      "size": 28221,
-      "sha256": "a6f8a8c4d90ab02fba7085308a0d503397b44785e301988d42ef9c97a7e2db63"
+      "size": 28255,
+      "sha256": "67a86a277205fe4e0beaa1a12c29142aabab80d700efc862b4aceca95830a6ad"
     },
     {
       "path": "slugs.css",
@@ -105503,9 +105503,14 @@
       "sha256": "e8256843ee96b3201561cc6a6c5c51e6b9a48ea03a3cb00d4adf463f9be21abd"
     },
     {
+      "path": "the-sun.html",
+      "size": 2302,
+      "sha256": "f9f5daccaa4381b48e2eea433cc1d4c06b3d28e2fc5f647e1876cce4cfd1634a"
+    },
+    {
       "path": "writing.html",
-      "size": 3650,
-      "sha256": "ae1823eea132517a5e4215642666d2b7a368611590568ddd45f0b13a5875c90f"
+      "size": 3684,
+      "sha256": "565c93f423aa06c1a527d25eac983ed06347ab7263546a715413d41af34c9627"
     },
     {
       "path": "writing/a_slug.pdf",
