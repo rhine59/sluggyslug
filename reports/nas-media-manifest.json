@@ -59028,6 +59028,106 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "the-sun-media/1981-march/page-01.jpeg",
+      "size": 2692058,
+      "sha256": "34d1966cef57c0af695be2187e963cd7665292db6746adc50aeceb1676b6bfd0"
+    },
+    {
+      "path": "the-sun-media/1981-march/page-02.jpeg",
+      "size": 2944119,
+      "sha256": "0296eb6d06d41e545ef2c1dd044ada8b89ba1123d1d9992894bc0ae150678efb"
+    },
+    {
+      "path": "the-sun-media/1981-march/page-03.jpeg",
+      "size": 3145225,
+      "sha256": "0e771e444b324f6e94bebc6ed63e8492d251d80d382f204213896a7d4787759f"
+    },
+    {
+      "path": "the-sun-media/1981-march/page-04.jpeg",
+      "size": 2522966,
+      "sha256": "c997ffcb0b0855bca60014d75e8b0318cb0a5252659e7f53c32cf9d22f4edf3c"
+    },
+    {
+      "path": "the-sun-media/1981-march/page-05.jpeg",
+      "size": 2287802,
+      "sha256": "4fb35a87f7eec588aa0488dadeebb6cea98167992ea529265282200430957338"
+    },
+    {
+      "path": "the-sun-media/1981-march/page-06.jpeg",
+      "size": 2551502,
+      "sha256": "d651ac7180d043aa7e2977521f1330d8b309cf7936cc61555534c315157d8ba7"
+    },
+    {
+      "path": "the-sun-media/1981-march/page-07.jpeg",
+      "size": 2547599,
+      "sha256": "376b6949e0e41acfe09f5b22d84cdec8bbe165bdf26a5d231c9dff32d2e14411"
+    },
+    {
+      "path": "the-sun-media/1981-march/page-08.jpeg",
+      "size": 2831550,
+      "sha256": "eb8223bcb34611a9ac39938e58367e08a06aa1fee03bbd6207049677397485e3"
+    },
+    {
+      "path": "the-sun-media/1981-march/page-09.jpeg",
+      "size": 3252358,
+      "sha256": "6d88ab6736b6b9e2f0e9c828a0410c2f4166a87084c84c58aa468ffb5e71a3a3"
+    },
+    {
+      "path": "the-sun-media/1981-march/page-10.jpeg",
+      "size": 3282706,
+      "sha256": "0d74ef91792f859c2cb83bc46bf3a1048f037c0f2fe33bf558b86c84dbd82c28"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-01.jpeg",
+      "size": 100368,
+      "sha256": "b2e526baae0443d1446676008a6d05668a3d60edd261e9ac17f94dfbe3097c3d"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-02.jpeg",
+      "size": 105000,
+      "sha256": "4a461cc56d23d50c4e22bb7bd78665eb8e4f495ae97c2403037452d07f6b98f9"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-03.jpeg",
+      "size": 138809,
+      "sha256": "a019966b0a08beff9c83df83edd64ff440ba5658cdd1ed3c17f63fee0063b151"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-04.jpeg",
+      "size": 120918,
+      "sha256": "44d541d528ce59245d50fbddd2e4c9e85264129636ffbaaf59af4216bd99fe02"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-05.jpeg",
+      "size": 69629,
+      "sha256": "f9592a776fd990854cff86d68567fee956631d09314939a7bce8240f3e412331"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-06.jpeg",
+      "size": 111561,
+      "sha256": "6e0666586c5e5bebcb401c9baeab14e03f541f4c738662743d4bfda87afe0bff"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-07.jpeg",
+      "size": 108375,
+      "sha256": "cf7bf2857b0763e03064d5486d149274dbc9ff94fd3dc71699e58285bf4ad988"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-08.jpeg",
+      "size": 95459,
+      "sha256": "ebace8b058722a4ab0ecd267a16ea453a60f872cf6a4bc280da0822acba3ceb8"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-09.jpeg",
+      "size": 108874,
+      "sha256": "8c53a3e1d55ee4aaee7fdc5018070d5723e2654e760a1f25f38faf46696e5338"
+    },
+    {
+      "path": "the-sun-media/1981-march/thumbs/page-10.jpeg",
+      "size": 114157,
+      "sha256": "bdb29ed40b577f8483adb39ef7630fa46bedcf37a0d2eb9eba916c47190642df"
+    },
+    {
       "path": "the-sun-media/1986-april-august/page-01.jpeg",
       "size": 4059405,
       "sha256": "4434fe601f49692dfe14cee77d851616d378398bb1629aae79f96e2d536022af"
