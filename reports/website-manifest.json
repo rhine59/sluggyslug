@@ -105504,8 +105504,128 @@
     },
     {
       "path": "the-sun-april-to-august-1986.html",
-      "size": 2350,
-      "sha256": "560c0cd53e06dd5a14204b28a1bab5e288078475accfb02c16772e9ea4b19796"
+      "size": 7542,
+      "sha256": "210b09ce0ed13784cb1aed1c7fabd81afb98a495e4358f4764cf21f51c22ff66"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-01.jpeg",
+      "size": 4760848,
+      "sha256": "537fed7deae22dbc2d06c03330f219400d55bf49888049cd03eb2a988d29e99f"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-02.jpeg",
+      "size": 3667013,
+      "sha256": "77fe7f324e169298f338ee4ddada49fec16dc6fcd59371d5391a7f5e8a31ba31"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-03.jpeg",
+      "size": 3764786,
+      "sha256": "ca42529e0b9756fd7dd89ce77802be047ce3f4fba62557087f345bb57e09907f"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-04.jpeg",
+      "size": 2837603,
+      "sha256": "a53d3257a80a3367168e3bed77d123a7a4eaa8a4f90bd9199b1a8c49afa59d3a"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-05.jpeg",
+      "size": 3266573,
+      "sha256": "38683a81081b23725fb62e8df2df315ba69279d186d3467c8bb11fd306572a07"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-06.jpeg",
+      "size": 2955766,
+      "sha256": "d200f134c2befec6b1da320540d4e5c325551414ad3bbbe281b63e0ef03b1665"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-07.jpeg",
+      "size": 3079323,
+      "sha256": "0d553c948971a57877c4f4962c72be514c9e1b6ccf7a11c305e03bfd8de26539"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-08.jpeg",
+      "size": 3041533,
+      "sha256": "b5c867213b27a3c41c1a569a2eb30205f9c072405d9619ca7b49db1a921727a5"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-09.jpeg",
+      "size": 3688230,
+      "sha256": "6c35a2ea5a3c4e88005a6bc183e64dad49601025a0b02741165a105d97197d46"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-10.jpeg",
+      "size": 3614114,
+      "sha256": "9f35d1d3233e0ffe1521a3a37094841e4cf669203dac3c3973fb48198eaf2337"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-11.jpeg",
+      "size": 3586891,
+      "sha256": "31d43e01175668c523ea4bbd0c12802c1e2c99930f3033e111345ec8159407be"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/page-12.jpeg",
+      "size": 3346461,
+      "sha256": "8a8e4f787e9feda4c5a145bf79c3803938e4ab98a81aeca562e531b6a6127665"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-01.jpeg",
+      "size": 182442,
+      "sha256": "49c5278e2fbf6e65f02c86b976259890f55c1dfe27bf1e40f6e6d21f5bb15e74"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-02.jpeg",
+      "size": 150847,
+      "sha256": "c85955c3b71cca0671db702ed542bd993bc19f5c7496694f9efaea2aa3faa806"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-03.jpeg",
+      "size": 158725,
+      "sha256": "2fd86ad636cd64199574aac42070be6f578d7adff3c51cc00f6da091e1612af4"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-04.jpeg",
+      "size": 82709,
+      "sha256": "769fccc56f642ac3989197aca20cb5495344c4a7e58f36cf13c956ae73c97d25"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-05.jpeg",
+      "size": 119470,
+      "sha256": "0b0f0ea20597484850ba8ff9719dae85c0ebc026b92ab4f73ff43eb9c79d3ed6"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-06.jpeg",
+      "size": 94235,
+      "sha256": "23b0acbf180f6df4e9fb4801c386ae2fc0a0d394f7a68fca3ba2a830d6345a61"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-07.jpeg",
+      "size": 86320,
+      "sha256": "84ef7ef70ffc1380438fa2fc00f480506f6c6babef8834d67996161db6652f40"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-08.jpeg",
+      "size": 113551,
+      "sha256": "c55a7040e317ddab81d9dafe1a824c6e7b1b4f10bdaac9d6516fe745ce5a61c7"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-09.jpeg",
+      "size": 151370,
+      "sha256": "a23529311d34d174c541d245a99aa9fe0d6bd01a9052d0046876ed7028da984a"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-10.jpeg",
+      "size": 149543,
+      "sha256": "b775297f127b1d558a860892b6a78453d2a68db973a28048e80131c5c1c6480d"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-11.jpeg",
+      "size": 149210,
+      "sha256": "ec476e37d7a6f36102b62a4c0e4543b79f9428ebdcda7a3b9996cfc254a5ea06"
+    },
+    {
+      "path": "the-sun-media/1986-april-august/thumbs/page-12.jpeg",
+      "size": 120645,
+      "sha256": "e93b2e2b2fed7da8be43f89725a6104d39bdd74ada0f201e72565329046bd9d7"
     },
     {
       "path": "the-sun.html",
