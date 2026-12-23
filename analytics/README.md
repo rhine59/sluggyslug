@@ -1,4 +1,8 @@
-# SLUGS analytics – private staging
+# SLUGS analytics – live on /new
+
+The active deployment uses the LAN dashboard and same-site tracking routes described below. SSH is only for administration. Use SLUGS Analytics.command on the Mac to open the dashboard. Choose site 1 and the required date range. Visitors reports cover visits, time and approximate location. Acquisition reports show sources when available. Behaviour reports show page views. Choose the vertical bar chart in reports offering that view. Page views and visits are different measures. Direct access can include missing referrer information.
+
+The original site is excluded. The initial verification generated three page views, including one labelled SLUGS tracking verification. No historical visits were imported. The script tracks HTML page loads, not individual in-page image swipes. Blockers and privacy preferences can reduce recorded counts.
 
 The NAS currently denies SSH forwarding. The tunnel instructions apply only where the administrator permits forwarding. The installer is listening on NAS loopback only. Do not expose the installer publicly.
 
@@ -22,7 +26,7 @@ Run ./connect.sh on the Mac to open or reuse the private connection through the 
 
 The slugs.org.uk portal points to /volume1/web/slugs and currently inherits access_log off. The www portal has a separate root. No shared server logs should be imported. Site-specific logging requires a separate NAS administrative change. Docker access alone is sufficient for staging. The NAS shell may need /usr/local/bin added to PATH.
 
-## LAN dashboard and staged /new tracking
+## LAN dashboard and /new tracking
 
 Use SLUGS Analytics.command on the Mac on the local network. This starts a dedicated Chrome profile with granvillehouse.synology.me:9449 resolved to 192.168.1.99. DSM proxies HTTPS to 127.0.0.1:9089 with the SLUGS LAN only profile allowing 192.168.1.0/24 then denying all. No router forwarding. Matomo site ID 1.
 
