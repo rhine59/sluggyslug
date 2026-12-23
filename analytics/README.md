@@ -1,5 +1,7 @@
 # SLUGS analytics – private staging
 
+The NAS currently denies SSH forwarding. The tunnel instructions apply only where the administrator permits forwarding. The installer is listening on NAS loopback only. Do not expose the installer publicly.
+
 This stack starts Matomo and MariaDB only. It does not collect visits until a data source is configured. Keep the installer private. Do not forward 9089 on the router.
 
 1. Run check.sh on the NAS with administrator privileges. Check the effective Web Station configuration for a dedicated SLUGS log or a hostname field. Never import a shared log unfiltered. Check rotation and earliest retained dates before promising historical reports.
