@@ -1,0 +1,28 @@
+# Only the two fixed tracker resources, never the admin UI.
+location = /new/metrics/matomo.js {
+    limit_except GET { deny all; }
+    proxy_pass_request_headers off;
+    proxy_pass_request_body off;
+    proxy_set_header Host granvillehouse.synology.me:9449;
+    proxy_set_header Content-Length "";
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_hide_header Set-Cookie;
+    proxy_hide_header Location;
+    set $args "";
+    proxy_pass http://127.0.0.1:9089/matomo.js;
+}
+location = /new/metrics/matomo.php {
+    limit_except POST { deny all; }
+    client_max_body_size 64k;
+    proxy_pass_request_headers off;
+    proxy_set_header Host granvillehouse.synology.me:9449;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_set_header User-Agent $http_user_agent;
+    proxy_set_header Accept-Language $http_accept_language;
+    proxy_set_header Content-Type $content_type;
+    proxy_hide_header Set-Cookie;
+    proxy_hide_header Location;
+    set $args "";
+    proxy_pass http://127.0.0.1:9089/matomo.php;
+}

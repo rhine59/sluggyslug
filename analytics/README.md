@@ -21,3 +21,11 @@ Run ./connect.sh on the Mac to open or reuse the private connection through the 
 ## Web Station
 
 The slugs.org.uk portal points to /volume1/web/slugs and currently inherits access_log off. The www portal has a separate root. No shared server logs should be imported. Site-specific logging requires a separate NAS administrative change. Docker access alone is sufficient for staging. The NAS shell may need /usr/local/bin added to PATH.
+
+## LAN dashboard and staged /new tracking
+
+Use SLUGS Analytics.command on the Mac on the local network. This starts a dedicated Chrome profile with granvillehouse.synology.me:9449 resolved to 192.168.1.99. DSM proxies HTTPS to 127.0.0.1:9089 with the SLUGS LAN only profile allowing 192.168.1.0/24 then denying all. No router forwarding. Matomo site ID 1.
+
+Run bash stage.sh from the Mac for new HTML pages only. This requires both chatgpt and slugs-nas SSH access. The script writes private backups outside the site under pages-before and inserts one deferred script tag without re-encoding page text. The initial shared file is deliberately inert. Run verify-pages.py on the NAS immediately after first staging. Never restore the entire snapshot over later live edits.
+
+The site-specific Web Station include is user.conf.slugs-analytics. Check the site UUID before using on another installation. install-route.sh needs NAS administrator privileges. It checks nginx configuration before and after, then reloads. Verify HTTPS GET /new/metrics/matomo.js returns JavaScript, GET /new/metrics/matomo.php is denied, and POST sends a test event to site 1. Verify dashboard access remains restricted and test the visitor location provider before relying on geographic reports. Only then deploy traffic.js as /new/assets/slugs-traffic.js. It disables tracker cookies, honours Do Not Track and GPC, strips page queries and uses the referrer origin. Pause collection by replacing the shared script with a comment. For rollback remove only the dedicated user.conf.slugs-analytics include and test nginx configuration before reloading. No log imports.
