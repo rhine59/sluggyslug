@@ -59618,6 +59618,206 @@
       "sha256": "f3e5136bf775efc3521b51f95ad580a7b33fb7e6951503c4813925cb78712adc"
     },
     {
+      "path": "the-sun-media/1984-review/page-01.jpeg",
+      "size": 3816276,
+      "sha256": "83369cc42d480352582f9227c38ed34285e1970fd9eb537ff15ddc827ac0142d"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-02.jpeg",
+      "size": 4290247,
+      "sha256": "78191512438d47fd6ee14fb37290002bddb60691e8bbcb16b7f04ceb385a34d6"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-03.jpeg",
+      "size": 5090296,
+      "sha256": "41bc28216416a784d31117c58c23aadfdee57de8d9a64314ee220f5b29cfa787"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-04.jpeg",
+      "size": 3712013,
+      "sha256": "1241fd5f92f0b7792a5c7e5a39981e9a16e3763ebfa9b883135ca9dd50661489"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-05.jpeg",
+      "size": 4698341,
+      "sha256": "f4beda8e14f9e7a1e30cb7579563d785967d9deaab29a93e97c4e3c3720163fa"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-06.jpeg",
+      "size": 4522738,
+      "sha256": "0dcb38901f5d84dcd412bd8221eaf1325e723f7f2cf3ef52276a8ece8bc2a1e2"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-07.jpeg",
+      "size": 4296920,
+      "sha256": "1b65ceb19e4787491f7d48df6221877237f5a1af105009063ec551d494971a0a"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-08.jpeg",
+      "size": 4549052,
+      "sha256": "1bf89b0cd5dead9e8f3e9f337b89edf3c43ceda08c69f3784f2379b8bc8136b7"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-09.jpeg",
+      "size": 3048046,
+      "sha256": "eba5ebde130211b0a95d34cbb2b21e53b27f575bb8127a36d47501edb3592734"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-10.jpeg",
+      "size": 2963128,
+      "sha256": "1788eb8b00a13d7b7bd6e1651b62d139b783c51344e1c8d82bb01f4870129f03"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-11.jpeg",
+      "size": 3248068,
+      "sha256": "2a18f9c54a81f59e270690010afc7af7c75e4e43e4b5595551e94100a4945229"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-12.jpeg",
+      "size": 4228639,
+      "sha256": "ee52f8a79bfd209449cdcc1d94854ea9850a6444435edf30954f7dc471802c72"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-13.jpeg",
+      "size": 4091145,
+      "sha256": "f0d65a33d057fa23fda3f8f55dc313904208a0cae32d3220ce2062623ca84063"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-14.jpeg",
+      "size": 3308132,
+      "sha256": "c1d2ee7c903c81d85a0172b8f7c319c81e9110b5605fc29a2b1364f8a026a0eb"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-15.jpeg",
+      "size": 3274921,
+      "sha256": "babe41cc669b3ba4ce6be93f70fff3981521d56d3a3d9455c9b2140af1312e44"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-16.jpeg",
+      "size": 3421721,
+      "sha256": "dd29dddf9b6e8add25b533cb0064a47dc8cd60d154de53eff78af54471d7a234"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-17.jpeg",
+      "size": 2959437,
+      "sha256": "d39e4f190ab22f7d73cd0bef6c21e944aecb5c7d43cae2cb0cf72e3a5a187bf4"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-18.jpeg",
+      "size": 3055365,
+      "sha256": "fba41e3462804629b6d683029fa448a495bbae380a05ad49d7d5a4e64bd951b3"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-19.jpeg",
+      "size": 3339617,
+      "sha256": "cfc035649fa9e95b00866c1b5f46590caba832acb8fd168107cf07172a2632ef"
+    },
+    {
+      "path": "the-sun-media/1984-review/page-20.jpeg",
+      "size": 4336139,
+      "sha256": "87334b1a19ee45dc7b4095a11f7f001289cb26d8a4484cc28e53961576ff0850"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-01.jpeg",
+      "size": 133366,
+      "sha256": "0a698f7452766b1013a7b0767179ce47bbce8ea9f5153caf1b6de07b00a4e907"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-02.jpeg",
+      "size": 134445,
+      "sha256": "a75dbcb2572521ddfb7dd9d64327fa8f7ab8c4b022023c2ac0e889200151d50a"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-03.jpeg",
+      "size": 184404,
+      "sha256": "121f8e10cfb818fba427b9a552057b0063e02da9bb147fdf460e59be2cc7454f"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-04.jpeg",
+      "size": 53187,
+      "sha256": "b791f2f51f89704f5c7c36f34af16aa25437d8088e8e1a4dd898f42b85e909d8"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-05.jpeg",
+      "size": 146539,
+      "sha256": "f02f53c7592a747f5ded58f2c8aacca286b8c93165bb72bf55f13573d109cf68"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-06.jpeg",
+      "size": 111979,
+      "sha256": "6c73b2dcb9dff244429d2252c9ac69233e179ba0639dd93b3c01b5b5c60c6001"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-07.jpeg",
+      "size": 95234,
+      "sha256": "25d28d8b5a4a48e86e227d4048ee8e9f6fd3ab479d61fd70ecf4535a54c30458"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-08.jpeg",
+      "size": 113927,
+      "sha256": "e813dcea1765bdfe206f55b5b2fd1902d60d32ce3eb2ac9af4e33e3eb24e48e9"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-09.jpeg",
+      "size": 102837,
+      "sha256": "e9f3ac58bb95c44e1f9aaa4919b90f63bbcd2de31c646a1149dc8d71a40a0530"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-10.jpeg",
+      "size": 136618,
+      "sha256": "460557136f03c3283bb6d2a4027dd4f13a0fea823a9cf8f095de0606f8ff7c71"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-11.jpeg",
+      "size": 97753,
+      "sha256": "28752bd13bc095f418523dbb432ecff78affec1beff94e619413f6adc168987b"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-12.jpeg",
+      "size": 138410,
+      "sha256": "8cb4d6cf9bd33a5467ebc1350525ee2b757c45b1ca5c1f68bb0b1a184a72f939"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-13.jpeg",
+      "size": 116849,
+      "sha256": "2237fb1c9c6df1d7eefc76a0243ca97b1ea74e1e7c09433fdbafe56cbc9533ff"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-14.jpeg",
+      "size": 87009,
+      "sha256": "17f605f1c02e46256f161740bd374029eb85e0ace6a7e83bda6819e836aa427f"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-15.jpeg",
+      "size": 102944,
+      "sha256": "7f9def58d4d097754959d98552d0b863fe3fc6e2da324373e1ac3a75fd5ec705"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-16.jpeg",
+      "size": 65973,
+      "sha256": "34cbbaf21fc9aa064e1f94665f567e4306da8bf4e72f88899f77cd2bfc36867a"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-17.jpeg",
+      "size": 86848,
+      "sha256": "7ec58d865605654f9c9d28783e4becd34e68043aeb3af574b345e98e6a5370c3"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-18.jpeg",
+      "size": 83879,
+      "sha256": "3a2368548728a2da9bd203893a78a4bd3f32c0613354587125401225ead2f620"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-19.jpeg",
+      "size": 90768,
+      "sha256": "bb7ec0610e0c2e803a2a69a2a4c7672f8af281e7e9a851980ef3dcc6e7e9f6ce"
+    },
+    {
+      "path": "the-sun-media/1984-review/thumbs/page-20.jpeg",
+      "size": 122868,
+      "sha256": "85e6f4eddf1596be6e04e6ff8eccedf79cf28edf4752dee3f37b9089a5b1e106"
+    },
+    {
       "path": "the-sun-media/1984/page-01.jpeg",
       "size": 3242359,
       "sha256": "437a4d213a688a98088ba12f49730267d5f371009969c8102d469bdcc255e0ec"
