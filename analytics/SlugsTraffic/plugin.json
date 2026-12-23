@@ -1,0 +1,1 @@
+{"name":"SlugsTraffic","description":"Rolling SLUGS traffic reports","version":"1.0.0","license":"GPL v3+","require":{"matomo":">=6.0.0,<7.0.0"}}

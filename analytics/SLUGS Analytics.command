@@ -10,4 +10,4 @@ curl -fsS --max-time 12 --resolve "$host:$port:$ip" "$url" -o /dev/null || {
 }
 profile="$HOME/Library/Application Support/SLUGS Analytics"
 mkdir -p -m 700 "$profile"
-open -na "Google Chrome" --args --user-data-dir="$profile" --no-first-run --no-default-browser-check --host-resolver-rules="MAP $host:$port $ip:$port" "$url"
+open -na "Google Chrome" --args --user-data-dir="$profile" --no-first-run --no-default-browser-check --host-resolver-rules="MAP $host:$port $ip:$port" "${url}index.php?module=CoreHome&action=index&idSite=1&period=day&date=today#?idSite=1&period=day&date=today&category=Dashboard_Dashboard&subcategory=2"
