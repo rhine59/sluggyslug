@@ -105518,6 +105518,11 @@
       "sha256": "96e03369905335f7542d7fa15a7aefcf18e82391e3f4df45cce2151beb8b7fed"
     },
     {
+      "path": "the-sun-december-1982.html",
+      "size": 8027,
+      "sha256": "48993379b3213eee76d0798481c80ee2aababd586fed0b14c9370fd757dc4497"
+    },
+    {
       "path": "the-sun-march-1981.html",
       "size": 6429,
       "sha256": "d06561d8fc8d2dc618f2a689e7d037e346ce9f6c63eb0fd2f3a9780cbd7af4c6"
@@ -105701,6 +105706,146 @@
       "path": "the-sun-media/1981-march/thumbs/page-10.jpeg",
       "size": 114157,
       "sha256": "bdb29ed40b577f8483adb39ef7630fa46bedcf37a0d2eb9eba916c47190642df"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-01.jpeg",
+      "size": 3842538,
+      "sha256": "ad0800bf80611c260a3a510292e8c5c6a76b02f2221f87382222c09eaf895796"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-02.jpeg",
+      "size": 3938860,
+      "sha256": "3c64ce54c844127a749d9d050e6f9cdf1a7e228756e377e11be2138bdab95d56"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-03.jpeg",
+      "size": 2909469,
+      "sha256": "094471524450b7f083cf56f1734df109bca5f5cdd18e1b5434a40674de76b6b9"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-04.jpeg",
+      "size": 4148579,
+      "sha256": "5aadc26e57495929bd19da292d02513376d29d02c52d8bdb3e00259f69dc4ec3"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-05.jpeg",
+      "size": 3723152,
+      "sha256": "1b8e544329340f144dd31839582959c46269ea3352565b814918968aa08c58e3"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-06.jpeg",
+      "size": 3662344,
+      "sha256": "f6296e3ae768c94fb1e940c5a43407981e4269ba879001e807e595331dc7f193"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-07.jpeg",
+      "size": 3944357,
+      "sha256": "450d44ec3ec3a5bcedebe55351cd7542edd5cc4fceb03f73cef7dc6819f8d464"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-08.jpeg",
+      "size": 3464538,
+      "sha256": "7dad8e3ba75dc54b94ea9ddbce0ee8aa385f4f94c37b8172b40add295676005a"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-09.jpeg",
+      "size": 3606411,
+      "sha256": "48b14b550a27e1cf5778672b6e57872c968d0f12994b4decf1a515e39b9896f7"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-10.jpeg",
+      "size": 4114680,
+      "sha256": "de3810dab67a5423c3a27270bfb95ec489ae1b265e3b3db871ec1f4aef259912"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-11.jpeg",
+      "size": 2992156,
+      "sha256": "e4e74cc376a4791adb4d6a15e3b0358cbc9e1150c390a805196aafc5864e85cb"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-12.jpeg",
+      "size": 3704381,
+      "sha256": "933226a8d8d09c65257f1029ee311d9ccbed77b79ac0b54f3ad7eabcb8ca8691"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-13.jpeg",
+      "size": 2401775,
+      "sha256": "796ae4bd9f3232d55c958455fe74274759cde8c73586349c7a383ff9f62a03f2"
+    },
+    {
+      "path": "the-sun-media/1982-december/page-14.jpeg",
+      "size": 3390918,
+      "sha256": "c3b7e5ec16529a991799f765c07fec33719f83aea4d069fbbbe9c6ca11eef57a"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-01.jpeg",
+      "size": 188736,
+      "sha256": "29139d0f0276aace71e0956ae699fee79c021a7c507e9012552cdfe377b97088"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-02.jpeg",
+      "size": 138769,
+      "sha256": "a6cfa33cac8e4efa194126b6a68346752e8f4cc08b35581bed78ca571d815108"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-03.jpeg",
+      "size": 84661,
+      "sha256": "57e0a98a1129a507308ca46bc873f91ba2dafd4c03fe941ee539a231b61f4c25"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-04.jpeg",
+      "size": 117448,
+      "sha256": "b94e6cac9bd736f9b5dc7633ca16f595fed29f40ec3813d6c0d5b5782141b5bd"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-05.jpeg",
+      "size": 128612,
+      "sha256": "fecfa0b8547210c72fe47fce36922ae2a531e0605e13692e5d2af854bb2b2417"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-06.jpeg",
+      "size": 118303,
+      "sha256": "1d2846b5ef38de9f2696585822bb38a0a78ec169678c5a3c7f3864cbda6342a4"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-07.jpeg",
+      "size": 123580,
+      "sha256": "13165bb991b27a2c97a60524a5d1c03278ef969cbff7137cd2197766bd357620"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-08.jpeg",
+      "size": 74257,
+      "sha256": "19bdbc6ac23008ce8048aae73034eca9d464887dbdb4c391ed36a7081b47b365"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-09.jpeg",
+      "size": 126625,
+      "sha256": "e7dcde9c38cc59dace155b10072e141bdedd56d34253faa76f93577486863c3e"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-10.jpeg",
+      "size": 136736,
+      "sha256": "94379668caed4dc2e20792a66a977e366febc39215e4e64970fbda93acd0e168"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-11.jpeg",
+      "size": 87211,
+      "sha256": "08a42cc7100dfe24bea4709d6fa787a98de28e13f8641c5527b3308d9237dde5"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-12.jpeg",
+      "size": 104908,
+      "sha256": "05d25f9b10291fb9b3b9b0f91f894c5c9db44dd4e03810e9434cfbff0a14b2b8"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-13.jpeg",
+      "size": 107849,
+      "sha256": "bc0bbe144e178b2c29dc3dff4f63631592fd91886990a59813fdc86d0bc80858"
+    },
+    {
+      "path": "the-sun-media/1982-december/thumbs/page-14.jpeg",
+      "size": 107465,
+      "sha256": "3e898b7a0542087543b937b7f203a9123deae5781d52d131e74dccb80f28d056"
     },
     {
       "path": "the-sun-media/1982-october/page-01.jpeg",
@@ -105914,8 +106059,8 @@
     },
     {
       "path": "the-sun.html",
-      "size": 2649,
-      "sha256": "f1131f76c5835196d298adf6ddc9f967d6145f9355e40d9764245e1c43e2e8c9"
+      "size": 2756,
+      "sha256": "503533bdfd42716f6f94fc8980aebdbd0fc453a63747adf26ae4c9d74cf924f6"
     },
     {
       "path": "writing.html",
