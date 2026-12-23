@@ -105528,6 +105528,16 @@
       "sha256": "461b4379a190e5b578c1bc384ade9c8ba4a0579efae104391e0311e495961e66"
     },
     {
+      "path": "the-sun-1988.html",
+      "size": 8169,
+      "sha256": "60abff136b8065d01bcc7912ef845f4f690166d13accd10a75215eca7dcde1f2"
+    },
+    {
+      "path": "the-sun-angus-wood.html",
+      "size": 3595,
+      "sha256": "4fc54a6f7326edeb80be633d6d25fff86cf5fc10925c1ebc3392705d0634c29c"
+    },
+    {
       "path": "the-sun-april-to-august-1986.html",
       "size": 7533,
       "sha256": "96e03369905335f7542d7fa15a7aefcf18e82391e3f4df45cce2151beb8b7fed"
@@ -106683,6 +106693,261 @@
       "sha256": "3d1c3db89cea332bad8e78310bde0af02d1576c5145f7cf60c7cd2b35b41ce91"
     },
     {
+      "path": "the-sun-media/1988/page-01.jpeg",
+      "size": 3251855,
+      "sha256": "9091ae7fe915119b76c78fd68b32d568a90b18e752b2dbf40fa2d60fe8459eec"
+    },
+    {
+      "path": "the-sun-media/1988/page-02.jpeg",
+      "size": 2704220,
+      "sha256": "435222ec0066f008861dc7c1bb004c25b025dd4e655d6043581f2d5db77a4d6a"
+    },
+    {
+      "path": "the-sun-media/1988/page-03.jpeg",
+      "size": 3100024,
+      "sha256": "c62aabffaf3de41c4b85ada350e500ad61c410e687fcc5c3bf434781144069a9"
+    },
+    {
+      "path": "the-sun-media/1988/page-04.jpeg",
+      "size": 3779216,
+      "sha256": "d25f4b36401712e77aa217914c428670e09298ec7ca0ce4ebc900d6c4adc0069"
+    },
+    {
+      "path": "the-sun-media/1988/page-05.jpeg",
+      "size": 4337704,
+      "sha256": "098e0e8c80891343967839eee13c6f7197fbefd3857de63d722278f7768959b2"
+    },
+    {
+      "path": "the-sun-media/1988/page-06.jpeg",
+      "size": 2887547,
+      "sha256": "a18b1930daacd83c8797bcda1571dd574922adbabb1146696d79906f0ef6bd8f"
+    },
+    {
+      "path": "the-sun-media/1988/page-07.jpeg",
+      "size": 4007465,
+      "sha256": "4a024b0eaebbba51913380869efeda6a751a1cfdb9e174988bc25996ea6aebfd"
+    },
+    {
+      "path": "the-sun-media/1988/page-08.jpeg",
+      "size": 2899850,
+      "sha256": "db47a2f5906de3020dd9b207bfd5844642f9f5ba8635a281990c05c86c05ee2e"
+    },
+    {
+      "path": "the-sun-media/1988/page-09.jpeg",
+      "size": 3283776,
+      "sha256": "1682f2ee650731369f2bd2f7ef60bf8320de7d37ef38a4d8020c6dbae872620d"
+    },
+    {
+      "path": "the-sun-media/1988/page-10.jpeg",
+      "size": 3420107,
+      "sha256": "d61e1ebbf69987be834176e8a2dc6b3e8b91e864d3643ee362f01ecbcbf448b6"
+    },
+    {
+      "path": "the-sun-media/1988/page-11.jpeg",
+      "size": 3292918,
+      "sha256": "139531cbcba3fd90cb38248cdf95776e3c493cc12cc1c4da75114c82e46b404f"
+    },
+    {
+      "path": "the-sun-media/1988/page-12.jpeg",
+      "size": 3489662,
+      "sha256": "f65a2641af95597ebb032b02429586693279807423bef26004920e0aaa193746"
+    },
+    {
+      "path": "the-sun-media/1988/page-13.jpeg",
+      "size": 3124954,
+      "sha256": "12d7bfcc331f9cf45844e8e94ce4a8b4b4c7ecbb7026cff2efd97058eecbd99f"
+    },
+    {
+      "path": "the-sun-media/1988/page-14.jpeg",
+      "size": 3929335,
+      "sha256": "a257e56814e970f01d00718951c38f8af849cc57bbb52b72cdb298516fe048eb"
+    },
+    {
+      "path": "the-sun-media/1988/page-15.jpeg",
+      "size": 3847997,
+      "sha256": "0fccf4f39b9208a9aacd0e06a39f2976eb2fe5ddefc3ab1374d50e029e4f63dd"
+    },
+    {
+      "path": "the-sun-media/1988/page-16.jpeg",
+      "size": 2624526,
+      "sha256": "8cd9327dcc387a3b55ba3352a6e25981d56f8e1229187297628d14dc58f040aa"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-01.jpeg",
+      "size": 171454,
+      "sha256": "1833d1805784e115c6fa815eb1b1ee0102e8da851da94688e757cd1f4324fadd"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-02.jpeg",
+      "size": 127213,
+      "sha256": "730aaef01574542a5e3724eaf831e4965d4030c0f0a096a6de8c93ccf8e7c16e"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-03.jpeg",
+      "size": 129216,
+      "sha256": "03e4ed09c029b350ebffd9a18922270c7d0bb1dd37ad40a9f6862ea1701b114f"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-04.jpeg",
+      "size": 103365,
+      "sha256": "37c3f8452809e6c67c621d06b88c99ff542954cbee1fa339ec584c662c272963"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-05.jpeg",
+      "size": 174176,
+      "sha256": "678f07df7f6b9b6971514f950b410d1f3fe22aeb09cbc6676ebdb8ad98c0371a"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-06.jpeg",
+      "size": 145737,
+      "sha256": "6ad5b9650171a7dfb308f45244fb82cf45fc4f247739dafff02983a01784c5d4"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-07.jpeg",
+      "size": 179977,
+      "sha256": "b8ff1b59a5b373a67e3c9d196ef7b8825280a417ad421ed2c795ed5ad462b405"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-08.jpeg",
+      "size": 154364,
+      "sha256": "a23c25a75fb0b78798ed63e63896eca4e02fd4e9093bbbc43f0ced504665112d"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-09.jpeg",
+      "size": 146832,
+      "sha256": "39312cfaf9d40a1dc79dd6b9f2227c0c3edcc478fa785a883dc20505fc1479b0"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-10.jpeg",
+      "size": 193232,
+      "sha256": "acd9da5a2c6a7b665859fbfefea8484ef0104f663cb4661ca2f45f46010527ac"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-11.jpeg",
+      "size": 151528,
+      "sha256": "9840afa168e00a4cd89ef60e1719a7150301365552d4f74f8078f1d4b79a4f3f"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-12.jpeg",
+      "size": 162000,
+      "sha256": "f782689e884c163f63f9b9b1d75f2c98fb41b2073c0add725d0faa51a1cade82"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-13.jpeg",
+      "size": 109938,
+      "sha256": "2f78311428a24db50627085a39f95b30989e7871e110e7f6a660be57e2748a62"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-14.jpeg",
+      "size": 118132,
+      "sha256": "612609d6a594d480c13f83e9e78957f359a0cd8600960ad1b2d96d3165eb6d4c"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-15.jpeg",
+      "size": 129479,
+      "sha256": "a430687bb280e5f9008f2e6de2372ca6e4bf3ecad643f130f1beb10a5d5c5a2d"
+    },
+    {
+      "path": "the-sun-media/1988/thumbs/page-16.jpeg",
+      "size": 66099,
+      "sha256": "1ecf36d9f457ebf193042eb35d995c91c8ca9ec0fa122758352b40cce81fa9b3"
+    },
+    {
+      "path": "the-sun-media/angus-wood/page-01.jpeg",
+      "size": 2467426,
+      "sha256": "8a1303780b3d4399703501439617593070777bdc10070f6c83b994d1f577a9c9"
+    },
+    {
+      "path": "the-sun-media/angus-wood/page-02.jpeg",
+      "size": 2338943,
+      "sha256": "d3b6eefcb0a0a5a08a1f7c552431ef5e67f4fd95cf9fb73b03a4fe64f10c2699"
+    },
+    {
+      "path": "the-sun-media/angus-wood/thumbs/page-01.jpeg",
+      "size": 79867,
+      "sha256": "0964f410ee2e711a86c52ba1c26d589c5400cce6ad8e1ce2a096eda450eeac2e"
+    },
+    {
+      "path": "the-sun-media/angus-wood/thumbs/page-02.jpeg",
+      "size": 171015,
+      "sha256": "3ec02d1e503061666dccb995007bdd0bc4c0991ed4ec9bbbf1cdb9a8d7c397af"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/page-01.jpeg",
+      "size": 2646446,
+      "sha256": "8857441342ff75c0aaa4e29906d9eb6b62c86fed033ee022d0983239d997af7c"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/page-02.jpeg",
+      "size": 3538521,
+      "sha256": "75812be965b68cb87565e9841cadae7356739479bffccaf6114a9b7cf7d79533"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/page-03.jpeg",
+      "size": 2053667,
+      "sha256": "39ff3dc7f8cf55e962230283b5f8283906a8246aeb3142c379d36c419cf02509"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/page-04.jpeg",
+      "size": 3606005,
+      "sha256": "ab408f510d8e6428539859b4e497ddd890a5e73888f04d0477df16a8b2242e58"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/page-05.jpeg",
+      "size": 4466119,
+      "sha256": "2acb5bb844335de8f6cfdb3f974fe8e8dd4fe990fde94caa743b0d423a61d5ac"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/page-06.jpeg",
+      "size": 3550765,
+      "sha256": "79566aaeee397e08950f75cccbb0d4f387e9edbbf4ef9e70debd6a51b225ffc6"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/page-07.jpeg",
+      "size": 4183476,
+      "sha256": "930af215ffabc26777d4465085f0d752664c6e9d7e6999cb60be4a966192deda"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/thumbs/page-01.jpeg",
+      "size": 107420,
+      "sha256": "4ebcde3af2f129491e92607098ccf547b247fa0cbd2a4ea7ef4c13142255c5e0"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/thumbs/page-02.jpeg",
+      "size": 84244,
+      "sha256": "937cbd1566bd809920aac63f7dded04cd9741c82aa4b1528f9df17b6cef070a1"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/thumbs/page-03.jpeg",
+      "size": 123606,
+      "sha256": "cf0900d5f1190ec13d348ef15db6b2efacea32649044c2c66e55b4d81d31e221"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/thumbs/page-04.jpeg",
+      "size": 166508,
+      "sha256": "9ca09590b3f92ea74dbd6c2449771ca2f8fed81b4f6679839ca971267e95edaf"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/thumbs/page-05.jpeg",
+      "size": 161505,
+      "sha256": "6fa2935737d20184dbabdea63dcae851e667311e43f63d072684c827b16b2b70"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/thumbs/page-06.jpeg",
+      "size": 147521,
+      "sha256": "37ab31439d42ff84cbc4ffd24f4c41722d45406c04f13e38aae9af46326f9502"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/thumbs/page-07.jpeg",
+      "size": 110546,
+      "sha256": "eda337f50655874f3a9610d3a1b240d71cecbd4dcb0f60a40f2c7cf501b5898b"
+    },
+    {
+      "path": "the-sun-miscellaneous.html",
+      "size": 5455,
+      "sha256": "e8b9377d5f5aea82a6e9877085efdd6ab20f781d534cfedd92b3ee1aa750be5f"
+    },
+    {
       "path": "the-sun-november-1980.html",
       "size": 5821,
       "sha256": "7088b7fe5ca2bc1d8775f5e5c99a5985bd524ea0f3ced1cd7b5a9e58afbafd85"
@@ -106694,8 +106959,8 @@
     },
     {
       "path": "the-sun.html",
-      "size": 3037,
-      "sha256": "7c816d3b6927c74771f5d9ba5f54b620e4b049fb76f98ebc6cd6e98cff3e5bc7"
+      "size": 3334,
+      "sha256": "6f8aa06cde0de671c612a30293380f3abcbd17c2d7383758f81ea06f38ab6316"
     },
     {
       "path": "writing.html",
