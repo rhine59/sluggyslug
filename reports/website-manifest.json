@@ -73733,6 +73733,16 @@
       "sha256": "81b20ee9985ecec314801840d23ca870d08fe510517e782a289d8c298241516b"
     },
     {
+      "path": "assets/sun-viewer.css",
+      "size": 1027,
+      "sha256": "9fe646886c361aac1688bd896cd055c308f11817a078b7860dcd515d8817ab02"
+    },
+    {
+      "path": "assets/sun-viewer.js",
+      "size": 2517,
+      "sha256": "69b9cd6a599b818d954ae3b4c80020d22f5a593e77d5d76cb4a75e5bd637bf36"
+    },
+    {
       "path": "assets/tresviso.jpg",
       "size": 77468,
       "sha256": "337a8133f508690731a48ebfc6ed15f420807533b719f3a5fd6f5eade3ac543a"
@@ -105504,13 +105514,13 @@
     },
     {
       "path": "the-sun-april-to-august-1986.html",
-      "size": 7431,
-      "sha256": "72ffcf930f9ac703a02286ecb8a801ac7670ef1c2ccfc8ad8cd35e4987c48b56"
+      "size": 7533,
+      "sha256": "96e03369905335f7542d7fa15a7aefcf18e82391e3f4df45cce2151beb8b7fed"
     },
     {
       "path": "the-sun-march-1981.html",
-      "size": 6327,
-      "sha256": "f74b4441d4fa529a1bb63a96eee0ed1e76a26b8ecf83b6dc35def3d9647b63ea"
+      "size": 6429,
+      "sha256": "d06561d8fc8d2dc618f2a689e7d037e346ce9f6c63eb0fd2f3a9780cbd7af4c6"
     },
     {
       "path": "the-sun-media/1980-november/page-01.jpeg",
@@ -105894,13 +105904,13 @@
     },
     {
       "path": "the-sun-november-1980.html",
-      "size": 5719,
-      "sha256": "23b5f67488ac6aadb9be85b6d91a3c48a82dd14b33bfb28b6ba62716d5a6ea64"
+      "size": 5821,
+      "sha256": "7088b7fe5ca2bc1d8775f5e5c99a5985bd524ea0f3ced1cd7b5a9e58afbafd85"
     },
     {
       "path": "the-sun-october-1982.html",
-      "size": 5685,
-      "sha256": "f6bba132c199ea58f77cd8525de7f508c904be0bb0bbe36c279cbc5857209445"
+      "size": 5787,
+      "sha256": "d2b1c2b483dd6828715d1433ff4ac33ce460080afe42d4a8da1d0bbc60d30dc3"
     },
     {
       "path": "the-sun.html",

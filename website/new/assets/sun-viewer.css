@@ -1,0 +1,20 @@
+html:has(#sun-reader[open]) { overflow: hidden; }
+#sun-reader {
+  background: #10211c; color: #fff; border: 0; padding: 0; margin: auto;
+  width: 100%; max-width: none; height: 100vh; height: 100dvh; max-height: none;
+}
+#sun-reader[open] { display: grid; grid-template-rows: minmax(0,1fr) auto; }
+#sun-reader::backdrop { background: #10211c; }
+#sun-reader .scan { min-height: 0; touch-action: pan-y pinch-zoom; }
+#sun-reader img { width: 100%; height: 100%; object-fit: contain; display: block; }
+#sun-reader .controls {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+  gap: clamp(6px, 3vw, 24px); padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
+  font: 16px system-ui; font-variant-numeric: tabular-nums;
+}
+#sun-reader a { color: white; }
+#sun-reader button {
+  background: #28463c; border: 1px solid #68867b; border-radius: 50%;
+  width: 44px; height: 44px; padding: 0; color: white; font: 26px system-ui; cursor: pointer;
+}
+#sun-reader :focus-visible { outline: 3px solid #efc773; }
