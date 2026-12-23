@@ -1,0 +1,40 @@
+services:
+  db:
+    image: mariadb:11.4
+    restart: unless-stopped
+    environment:
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+      MARIADB_DATABASE: matomo
+      MARIADB_USER: matomo
+      MARIADB_PASSWORD: ${SLUGS_DB_PASSWORD:?Run setup.sh first}
+    volumes:
+      - database:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    networks: [internal]
+  analytics:
+    image: matomo:apache
+    container_name: slugs-analytics
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${SLUGS_PORT:-9089}:80"
+    environment:
+      MATOMO_DATABASE_HOST: db
+      MATOMO_DATABASE_USERNAME: matomo
+      MATOMO_DATABASE_PASSWORD: ${SLUGS_DB_PASSWORD:?Run setup.sh first}
+      MATOMO_DATABASE_DBNAME: matomo
+    networks: [internal, default]
+    volumes:
+      - app:/var/www/html
+networks:
+  internal:
+    internal: true
+volumes:
+  app:
+  database:
