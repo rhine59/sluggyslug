@@ -59028,6 +59028,86 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "the-sun-media/1980-november/page-01.jpeg",
+      "size": 2822199,
+      "sha256": "3133ec669dd4cf6407058f0a13b98f3b33361c3c0060083d90c568e8ac8d6ccb"
+    },
+    {
+      "path": "the-sun-media/1980-november/page-02.jpeg",
+      "size": 3192201,
+      "sha256": "06316289b13e66c9ed33e90c5c4e66d606356f33db6c2fc0db7b9a7261328b2c"
+    },
+    {
+      "path": "the-sun-media/1980-november/page-03.jpeg",
+      "size": 2976731,
+      "sha256": "5c656d133255beaf75ce744839727c18819055ed695dc10b5221bcf39a020e5f"
+    },
+    {
+      "path": "the-sun-media/1980-november/page-04.jpeg",
+      "size": 3417527,
+      "sha256": "0cc6d6e49e37e2f72ce333d29a9ff8c9bdae9878335c97a1576141eb1e2ab30a"
+    },
+    {
+      "path": "the-sun-media/1980-november/page-05.jpeg",
+      "size": 4360976,
+      "sha256": "060b508e722b8923174d0d8076bf161d2d564b2a144004f2eef407d27fb80768"
+    },
+    {
+      "path": "the-sun-media/1980-november/page-06.jpeg",
+      "size": 3545351,
+      "sha256": "950b54512a385fbd0f4ed96a6d4f68379eaac450567d2987e334524defa1e318"
+    },
+    {
+      "path": "the-sun-media/1980-november/page-07.jpeg",
+      "size": 3574369,
+      "sha256": "67cceca998ddecdf2b6c82e4747fa786c4f4587ad23c4479b95484b54a7736bc"
+    },
+    {
+      "path": "the-sun-media/1980-november/page-08.jpeg",
+      "size": 3483262,
+      "sha256": "e444821c5894648ae1989e22a2b6b17eed432fed932e39cacecc77cd543cc2e0"
+    },
+    {
+      "path": "the-sun-media/1980-november/thumbs/page-01.jpeg",
+      "size": 125957,
+      "sha256": "0181d2e4819d136574fb42f2e8762e3fa1edf491f037a1c4aae477405941ce5a"
+    },
+    {
+      "path": "the-sun-media/1980-november/thumbs/page-02.jpeg",
+      "size": 123605,
+      "sha256": "c56f55ab7863db2704782a1deb0cfef1f8f6de327c49709d3cd5921f75f149ce"
+    },
+    {
+      "path": "the-sun-media/1980-november/thumbs/page-03.jpeg",
+      "size": 147490,
+      "sha256": "9a1cc287ea6317a89a7dee1f9181a3f18302c5666bc0e6058901417da804d44d"
+    },
+    {
+      "path": "the-sun-media/1980-november/thumbs/page-04.jpeg",
+      "size": 159358,
+      "sha256": "7e7e54dbde1d1f055a7d183aed4ca6b8058a5900f39c1ca14c902cc5f6f61048"
+    },
+    {
+      "path": "the-sun-media/1980-november/thumbs/page-05.jpeg",
+      "size": 195714,
+      "sha256": "6f4616aa529d966df09c4214dc1faf801e13b732768046a5737e9ee51cf21069"
+    },
+    {
+      "path": "the-sun-media/1980-november/thumbs/page-06.jpeg",
+      "size": 161253,
+      "sha256": "4e04d8a40541b314e5672a7c514bae79e89032de894803fb3d3771773c6b718c"
+    },
+    {
+      "path": "the-sun-media/1980-november/thumbs/page-07.jpeg",
+      "size": 150660,
+      "sha256": "ba87c70e13d1ab9846ca096ff4a40bd771e3ba196b8f8ab4ae33f62b36be534a"
+    },
+    {
+      "path": "the-sun-media/1980-november/thumbs/page-08.jpeg",
+      "size": 126488,
+      "sha256": "b78a5dda6f0be2d7eddd3fdfc64c72011084c2a9da4a7f94974ac7da2110e20a"
+    },
+    {
       "path": "the-sun-media/1981-march/page-01.jpeg",
       "size": 2692058,
       "sha256": "34d1966cef57c0af695be2187e963cd7665292db6746adc50aeceb1676b6bfd0"
@@ -59126,6 +59206,86 @@
       "path": "the-sun-media/1981-march/thumbs/page-10.jpeg",
       "size": 114157,
       "sha256": "bdb29ed40b577f8483adb39ef7630fa46bedcf37a0d2eb9eba916c47190642df"
+    },
+    {
+      "path": "the-sun-media/1982-october/page-01.jpeg",
+      "size": 3831529,
+      "sha256": "712ced5d5bf71e17145211e8fe4ed55c2149ed68f36a36b44bf5e1d17cb84d99"
+    },
+    {
+      "path": "the-sun-media/1982-october/page-02.jpeg",
+      "size": 2699336,
+      "sha256": "1313cd14b5732e134c433e78020965500dc6caeebd913b6c387dcb5083fd00cd"
+    },
+    {
+      "path": "the-sun-media/1982-october/page-03.jpeg",
+      "size": 2108990,
+      "sha256": "2f1eeb2d40909cb391d8cb491a5b986d0ca25d6e6ea915f2c9cbe97d048c7f5f"
+    },
+    {
+      "path": "the-sun-media/1982-october/page-04.jpeg",
+      "size": 2742567,
+      "sha256": "aef8049aa1fbe3d2775e71f248b6c133ce8dd2e975e0a1273c22750e7d1fdbe2"
+    },
+    {
+      "path": "the-sun-media/1982-october/page-05.jpeg",
+      "size": 3110664,
+      "sha256": "adf1ad972a8054b204d5d16faf759395bdf543324a69b7d5db003ade33eb1e61"
+    },
+    {
+      "path": "the-sun-media/1982-october/page-06.jpeg",
+      "size": 2575129,
+      "sha256": "405ccc676f0d9805bc5ae97a212234aeec350d4a915adf6fcf5200bde9ae1556"
+    },
+    {
+      "path": "the-sun-media/1982-october/page-07.jpeg",
+      "size": 2699406,
+      "sha256": "7720d4cf5cb1974bda79fa814bda24108ab6c4da84468de0294e036dce166f0d"
+    },
+    {
+      "path": "the-sun-media/1982-october/page-08.jpeg",
+      "size": 2601903,
+      "sha256": "b5cecb5742cc7c0a06073f8f9053b39313af266bcf6b7ae6634fc6e898ff16b4"
+    },
+    {
+      "path": "the-sun-media/1982-october/thumbs/page-01.jpeg",
+      "size": 156720,
+      "sha256": "505c2dc29152523d03df6b8d0f49e790d5e300d7a064210679de792d2614a374"
+    },
+    {
+      "path": "the-sun-media/1982-october/thumbs/page-02.jpeg",
+      "size": 107833,
+      "sha256": "5fdf3cfe61e41a0075cc81a710ae37916e163abee51455e288b72d418acbaefb"
+    },
+    {
+      "path": "the-sun-media/1982-october/thumbs/page-03.jpeg",
+      "size": 110147,
+      "sha256": "e46d703e976850dc08de4d59f4f8cd03e3b7e4dcedaec7be191e76e119dce530"
+    },
+    {
+      "path": "the-sun-media/1982-october/thumbs/page-04.jpeg",
+      "size": 109097,
+      "sha256": "74d7dd79fb1b86c5462d37c10785cd0fdc27cf8cc393ac25490749f578c9db39"
+    },
+    {
+      "path": "the-sun-media/1982-october/thumbs/page-05.jpeg",
+      "size": 108772,
+      "sha256": "2a80aa921d9c10b1b659442fc6a3b0a668cb463e8016c08523481cbf3457afc4"
+    },
+    {
+      "path": "the-sun-media/1982-october/thumbs/page-06.jpeg",
+      "size": 113841,
+      "sha256": "6eb7475b6434606f2df22c59f692fcd30880f25e2b669533895082a4e350cc34"
+    },
+    {
+      "path": "the-sun-media/1982-october/thumbs/page-07.jpeg",
+      "size": 110871,
+      "sha256": "5169e9ed7c7a0659b57aa190eb6acae71375b9ec33b847c02faf4a64c1a30a5f"
+    },
+    {
+      "path": "the-sun-media/1982-october/thumbs/page-08.jpeg",
+      "size": 120780,
+      "sha256": "029e8a39e6d310f83e24e232f39e8c016e9dec8eb7dee66376f340cf9ba6b613"
     },
     {
       "path": "the-sun-media/1986-april-august/page-01.jpeg",
