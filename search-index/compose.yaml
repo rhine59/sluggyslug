@@ -1,0 +1,13 @@
+services:
+  index:
+    build: .
+    container_name: slugs-search-index
+    restart: unless-stopped
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs: [/tmp]
+    volumes:
+      - /volume1/web/slugs/new:/site:ro
+      - /volume1/web/slugs/new/search-data:/output

@@ -73708,6 +73708,11 @@
       "sha256": "3712f98c393742ee1cf66fa78f5ce8cf8e1539f3a78b5145c758eadbaed034e3"
     },
     {
+      "path": "assets/archive-search.js",
+      "size": 3240,
+      "sha256": "182ecd9f31ae48b3dad9069315111821263ee36ee03867b2a2bfef870842abc1"
+    },
+    {
       "path": "assets/clapdale.jpg",
       "size": 106993,
       "sha256": "5d089be9d8d7268fb081d83002720cf3de9ea8c76019e19e1ba66d969a6a90d0"
@@ -105509,8 +105514,8 @@
     },
     {
       "path": "search.html",
-      "size": 28547,
-      "sha256": "3e94baecdcea8a5227dad738cde0426b04102cb90d2f8bc860c517267afbf4e2"
+      "size": 3337,
+      "sha256": "f95e3f3ebf4f1eca1148035cac7f57a66a9cc244116dfb080c199c76a597de5a"
     },
     {
       "path": "slugs.css",
