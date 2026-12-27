@@ -60743,6 +60743,16 @@
       "sha256": "930af215ffabc26777d4465085f0d752664c6e9d7e6999cb60be4a966192deda"
     },
     {
+      "path": "the-sun-media/miscellaneous/page-08.jpeg",
+      "size": 4109906,
+      "sha256": "bf5884d44e57a7cc92e6e5ca548c318af8e260a175a098c794b38f81370e3b5c"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/page-09.jpeg",
+      "size": 5287986,
+      "sha256": "68a3a0621ddba0d70875b9ccfa90d850a745e24518272e849f8d48741e52faf9"
+    },
+    {
       "path": "the-sun-media/miscellaneous/thumbs/page-01.jpeg",
       "size": 107420,
       "sha256": "4ebcde3af2f129491e92607098ccf547b247fa0cbd2a4ea7ef4c13142255c5e0"
@@ -60776,6 +60786,16 @@
       "path": "the-sun-media/miscellaneous/thumbs/page-07.jpeg",
       "size": 110546,
       "sha256": "eda337f50655874f3a9610d3a1b240d71cecbd4dcb0f60a40f2c7cf501b5898b"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/thumbs/page-08.jpeg",
+      "size": 143101,
+      "sha256": "f30ffb4b7234a442c770d6796d9827c9849a7f522aa3ec8a84a3717d2e516785"
+    },
+    {
+      "path": "the-sun-media/miscellaneous/thumbs/page-09.jpeg",
+      "size": 166764,
+      "sha256": "4b31036a49b6104facdc2f3a3f9915423f2912a1dac0b08f880113dd5674be5c"
     },
     {
       "path": "writing/the_caver.jpg",
