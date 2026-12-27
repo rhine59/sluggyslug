@@ -59028,6 +59028,166 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "songbook-media/page-01.jpeg",
+      "size": 2428774,
+      "sha256": "b95400281c60e47063060100386d2a5fbc957da2a31311e6f478b114e02cf44c"
+    },
+    {
+      "path": "songbook-media/page-02.jpeg",
+      "size": 3645977,
+      "sha256": "e19b513f10a660edc4cd5302452f40556fbcc0a23bba9f72ed8541de20eb6b18"
+    },
+    {
+      "path": "songbook-media/page-03.jpeg",
+      "size": 3808510,
+      "sha256": "e6f38fea6e866f369e12bb15d38865093ad6b1b74f999b5cb285c1832cef8881"
+    },
+    {
+      "path": "songbook-media/page-04.jpeg",
+      "size": 3858948,
+      "sha256": "eeedcfb7426204a606592bb282a33ee6466ae81f6ff69342fb3e43cecb1f007f"
+    },
+    {
+      "path": "songbook-media/page-05.jpeg",
+      "size": 3569700,
+      "sha256": "aee5f32b343b2a306372dca1d582e3c34db7de4a3746af759822d8476eb90b9e"
+    },
+    {
+      "path": "songbook-media/page-06.jpeg",
+      "size": 3538445,
+      "sha256": "4232558db114bcd81232df52157b5cd4ad697d8d6fc31376e84423ca0362752a"
+    },
+    {
+      "path": "songbook-media/page-07.jpeg",
+      "size": 3374538,
+      "sha256": "3900cfcf71f4e18174dad67669c824430481f2e28f516ec6c2f381a96c9c824f"
+    },
+    {
+      "path": "songbook-media/page-08.jpeg",
+      "size": 3985822,
+      "sha256": "5adf985ea84be67335e05cb76a4cfa4566e20af72c7677ace9ab07d8e31f4e1e"
+    },
+    {
+      "path": "songbook-media/page-09.jpeg",
+      "size": 3473451,
+      "sha256": "72c53ce96159a00d960a8e5e238f3e8f051dd926cceaa2e2434b1562b78c9d3e"
+    },
+    {
+      "path": "songbook-media/page-10.jpeg",
+      "size": 3964866,
+      "sha256": "98ea44afbacabffb24d0fb21049694018351b7f6f12b7043c49012aa11861936"
+    },
+    {
+      "path": "songbook-media/page-11.jpeg",
+      "size": 4234906,
+      "sha256": "3e76ef9bdf3a1e2335e4d5ac837bf43e8e78b80afc2471943da8f6357c2a3c49"
+    },
+    {
+      "path": "songbook-media/page-12.jpeg",
+      "size": 4655189,
+      "sha256": "1eca8774ba025d76a574437c398ae950bf21b9c47e9210cbb4b5b0aea79210ce"
+    },
+    {
+      "path": "songbook-media/page-13.jpeg",
+      "size": 3788829,
+      "sha256": "8b18cc798c631995557c2e942f6072dc2842d963cd228c08d5839726ee714cc9"
+    },
+    {
+      "path": "songbook-media/page-14.jpeg",
+      "size": 4033092,
+      "sha256": "c5f7ee30a5f857568e654923829b25796fb77d5fd1d79615de22cf13ab961106"
+    },
+    {
+      "path": "songbook-media/page-15.jpeg",
+      "size": 4555645,
+      "sha256": "df4e81428d758637cd640fc5646c5ce8b0a686246dfdf368ada1906491c1c531"
+    },
+    {
+      "path": "songbook-media/page-16.jpeg",
+      "size": 3548023,
+      "sha256": "c3c8fc6dbe05eba2575a4035cba331a0631916da60365feeb5ba166b4b5b0d48"
+    },
+    {
+      "path": "songbook-media/thumbs/page-01.jpeg",
+      "size": 69877,
+      "sha256": "137119864fed0960682ce0d7b45e37a565c85a19b88bc1891118e3b5e2b07991"
+    },
+    {
+      "path": "songbook-media/thumbs/page-02.jpeg",
+      "size": 82475,
+      "sha256": "f55cd1e942e4b4e81e3624b3e20d44bc3f4db6935bfbe02d38757542f6301be9"
+    },
+    {
+      "path": "songbook-media/thumbs/page-03.jpeg",
+      "size": 104614,
+      "sha256": "475e983e4c93f42ae854b76f5811702ec147b9470f1ccae809ac3725867ea018"
+    },
+    {
+      "path": "songbook-media/thumbs/page-04.jpeg",
+      "size": 112093,
+      "sha256": "a0376fb5440c9a59235e5aa0897189b6e31205f867cdfd5d4ae23f40db510e44"
+    },
+    {
+      "path": "songbook-media/thumbs/page-05.jpeg",
+      "size": 120205,
+      "sha256": "3fab067237dd022945a9b534906fc397d995479acb0d87e682697df2f794c392"
+    },
+    {
+      "path": "songbook-media/thumbs/page-06.jpeg",
+      "size": 84386,
+      "sha256": "bf76db0b2429fda6f51a826876b27b0afa9033fe9af422c78b0dd7e73da75e3e"
+    },
+    {
+      "path": "songbook-media/thumbs/page-07.jpeg",
+      "size": 85480,
+      "sha256": "d8b47236c73afa564c32b22e8072282854d52a560c6e81f63edc1d08e68718e1"
+    },
+    {
+      "path": "songbook-media/thumbs/page-08.jpeg",
+      "size": 108460,
+      "sha256": "820b94704f30d8c30f388faa2f99c13ecac5c0b13173702ea1a33801fe17b949"
+    },
+    {
+      "path": "songbook-media/thumbs/page-09.jpeg",
+      "size": 117410,
+      "sha256": "2cb68e76f4de19799bf5f0bac3bf382c7fd280442e09466ae1abf552b762bf2c"
+    },
+    {
+      "path": "songbook-media/thumbs/page-10.jpeg",
+      "size": 102967,
+      "sha256": "135be5ad70d2af89d976ce1f25ef68b9658fa8dfd2aeb82985ece353bc58e8dd"
+    },
+    {
+      "path": "songbook-media/thumbs/page-11.jpeg",
+      "size": 119742,
+      "sha256": "51ae8fa4e08d10fcd67b9cd6c5d429064346efa1b5f4711b7de706240341dc07"
+    },
+    {
+      "path": "songbook-media/thumbs/page-12.jpeg",
+      "size": 112532,
+      "sha256": "1b171cb5baee900694d340c94c0b99f2bbec6137525a5ab999ff657c8ba82d96"
+    },
+    {
+      "path": "songbook-media/thumbs/page-13.jpeg",
+      "size": 97007,
+      "sha256": "40780f62f81a36987daf8f7cfc6187780f285a16e96f719d041977abd4a6e6d2"
+    },
+    {
+      "path": "songbook-media/thumbs/page-14.jpeg",
+      "size": 109359,
+      "sha256": "302f141b39ba7132af1ff80d63b26a5caae41ac6da8d3945ca6b1a86c61b277d"
+    },
+    {
+      "path": "songbook-media/thumbs/page-15.jpeg",
+      "size": 106208,
+      "sha256": "77a729a99187d196fa416b97616e7cb2c7c522614834c4c9ac6332af97ec1c29"
+    },
+    {
+      "path": "songbook-media/thumbs/page-16.jpeg",
+      "size": 126455,
+      "sha256": "71c90d2fe94f904fd5549af15e2d96cb5db236c2af183a86162ada1f452f19e1"
+    },
+    {
       "path": "the-sun-media/1980-november/page-01.jpeg",
       "size": 2822199,
       "sha256": "3133ec669dd4cf6407058f0a13b98f3b33361c3c0060083d90c568e8ac8d6ccb"

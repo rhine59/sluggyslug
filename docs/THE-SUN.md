@@ -17,3 +17,5 @@ Select a scan and swipe left for the next page or right for the previous one. Na
 Retain assets/sun-viewer.css and the deferred assets/sun-viewer.js script in every new gallery. Keep each thumbnail inside the first link in its .sun-photo figure and link both it and the caption to the same full image.
 
 Angus Wood is filed under People → Tributes & obituaries. Keep its existing gallery URL and media paths. Preserve this placement on future imports and never add it back to The Sun index during a refresh.
+
+Songbook is a separate top-menu gallery. Its source folder is Songbook under Documents/thesun. The first import used IMG_6778.jpeg through IMG_6793.jpeg and excluded three unrelated screenshots. Keep it out of The Sun issue index.
