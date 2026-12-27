@@ -10,7 +10,7 @@ with tarfile.open(sys.argv[2], 'w') as archive:
     names = []
     for base, dirs, files in os.walk('.'):
         dirs[:] = [d for d in dirs if not d.startswith(('.', '@', '#'))
-                   and d.lower() not in ('thumbs', 'thumbnails', 'res', 'search-data')]
+                   and d.lower() not in ('search-data',)]
         for name in files:
             path = Path(base) / name
             if name.startswith(('.', '@', '#')) or path.is_symlink() or not path.stat().st_size:

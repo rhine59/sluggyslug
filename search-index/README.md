@@ -4,4 +4,6 @@ The NAS rebuilds the public data in /volume1/web/slugs/new/search-data at 03:00 
 
 On the NAS, run docker compose up -d --build in /volume1/docker/slugs-search-index. Check docker logs slugs-search-index and the public /new/search-data/archive-index.json. The output directory must be writable by UID 1026.
 
-Search matches visible HTML and text file content, titles and paths. Binary files use filenames and paths. Hidden paths, generated thumbnails, empty files, redirects and site support assets are excluded. Generated JSON stays on the NAS.
+Search matches visible HTML and text file content, titles and paths. Binary files use filenames and paths. Hidden paths, generated thumbnails, empty files, redirects and site support assets are excluded from ordinary results. Commented images in support folders are searchable. Generated JSON stays on the NAS.
+
+The indexer reads public photo comment text and display names from the comments volume through a read-only SQLite connection. Each comment is attached to its photo's search record. Results can show matching comment text. The daily schedule includes new comments, and docker compose exec -T index python run.py --once --force refreshes on demand.

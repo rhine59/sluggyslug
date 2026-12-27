@@ -6,10 +6,10 @@
   const status = document.querySelector('#search-status');
   const more = document.querySelector('#search-more');
   const normal = s => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
-  let rows, matches = [], shown = 0, timer;
+  let rows, matches = [], shown = 0, timer, activeTerms = [];
   function append() {
     const batch = matches.slice(shown, shown + 40);
-    for (const [url, title, kind] of batch) {
+    for (const [url, title, kind, comments] of batch) {
       const article = document.createElement('article');
       article.className = 'entry';
       const info = document.createElement('div');
@@ -25,6 +25,14 @@
       path.style.overflowWrap = 'anywhere';
       heading.append(link);
       info.append(label, heading, path);
+      const matched = activeTerms.length && comments.find(comment =>
+        activeTerms.some(term => normal(comment).includes(term)));
+      if (matched) {
+        const excerpt = document.createElement('p');
+        excerpt.textContent = 'Photo comment · ' + matched;
+        excerpt.style.overflowWrap = 'anywhere';
+        info.append(excerpt);
+      }
       article.append(info);
       results.append(article);
     }
@@ -38,6 +46,7 @@
     if (!rows) return;
     const query = input.value.trim();
     const terms = normal(query).split(/\s+/).filter(Boolean);
+    activeTerms = terms;
     if (update) {
       const params = new URLSearchParams();
       if (query) params.set('q', query);
@@ -63,7 +72,7 @@
   fetch('/new/search-data/archive-index.json', {cache:'no-cache'})
     .then(response => {if (!response.ok) throw Error(); return response.json();})
     .then(data => {
-      rows = data.map(([url,title,kind,content]) => [url,title,kind,'',normal(title+' '+decodeURIComponent(url)),normal(content)]);
+      rows = data.map(([url,title,kind,content,comments = []]) => [url,title,kind,comments,normal(title+' '+decodeURIComponent(url)),normal(content+' '+comments.join(' '))]);
       search(false);
     })
     .catch(() => {status.textContent = 'The search index could not load. Refresh this page to try again.';});

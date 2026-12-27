@@ -2,7 +2,9 @@
 import argparse
 import json
 import re
+import sqlite3
 import tarfile
+from collections import defaultdict
 from pathlib import Path, PurePosixPath
 from urllib.parse import quote
 
@@ -11,7 +13,15 @@ from bs4 import BeautifulSoup
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('inventory', type=Path)
 parser.add_argument('output', type=Path)
+parser.add_argument('--comments', type=Path)
 args = parser.parse_args()
+comments = defaultdict(list)
+if args.comments:
+    with sqlite3.connect(args.comments.as_uri() + '?mode=ro', uri=True) as db:
+        db.execute('PRAGMA query_only=ON')
+        for photo, name, body in db.execute('SELECT photo,name,body FROM comments ORDER BY id'):
+            comments[photo].append(f'{name}: {body}')
+
 types = {
     'Pages': '.htm .html', 'Photos': '.jpg .jpeg .png .webp .gif .avif .bmp .tif .tiff .svg',
     'Documents': '.pdf .txt .md .doc .docx .odt .xls .xlsx .csv .ppt .pptx .rtf',
@@ -26,7 +36,8 @@ with tarfile.open(args.inventory) as archive:
     for name in sorted(set(names), key=str.casefold):
         path = PurePosixPath(name)
         kind = extensions.get(path.suffix.lower())
-        if not kind or path.parts[0] == 'assets' or name == 'search.html':
+        support = path.parts[0] == 'assets' or any(part.lower() in ('thumbs', 'thumbnails', 'res') for part in path.parts[:-1])
+        if not kind or (support and name not in comments) or name == 'search.html':
             continue
         title = re.sub(r'[_-]+', ' ', path.stem).strip()
         content = ''
@@ -43,6 +54,6 @@ with tarfile.open(args.inventory) as archive:
             content = ' '.join(body.stripped_strings)
         elif name in members:
             content = archive.extractfile(members[name]).read().decode('utf-8', 'replace')
-        rows.append([quote(name), title[:240], kind, ' '.join(content.split())])
+        rows.append([quote(name), title[:240], kind, ' '.join(content.split()), comments.get(name, [])])
 args.output.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')))
-print(f'Indexed {len(rows):,} items')
+print(f'Indexed {len(rows):,} items and {sum(len(row[4]) for row in rows):,} public photo comments')
