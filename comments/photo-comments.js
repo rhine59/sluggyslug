@@ -1,10 +1,7 @@
 (async () => {
-  if (window !== window.top || document.querySelector('#slugs-comments')) return;
+  if (window !== window.top || window.__slugsCommentsLoading) return;
+  window.__slugsCommentsLoading = true;
   const endpoint = '/new/photo-comments';
-  try {
-    const response = await fetch(endpoint + '?photo=%2Fnew%2Fassets%2Fclapdale.jpg');
-    if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) return;
-  } catch { return; }
   const dialog = document.createElement('dialog');
   if (!dialog.showModal) return;
   dialog.id = 'slugs-comments';
@@ -93,12 +90,12 @@
   function decorate() {
     for (const img of document.images) {
       if (seen.has(img) || img.closest('#slugs-comments,#sun-reader') || !img.complete ||
-          img.naturalWidth < 60 || img.naturalHeight < 50 || !localImage(img.currentSrc || img.src)) continue;
+          img.naturalWidth < 40 || img.naturalHeight < 40 || !localImage(img.currentSrc || img.src)) continue;
       const anchor = img.closest('a') || img;
       const button = document.createElement('button');
       button.type = 'button';
       button.textContent = 'Comments';
-      button.style.cssText = 'font:12px system-ui;padding:3px 7px;margin:3px;cursor:pointer';
+      button.style.cssText = 'display:inline-block;background:#24483e;color:white;border:1px solid #476e61;border-radius:5px;font:14px system-ui;padding:6px 10px;margin:5px;cursor:pointer';
       button.onclick = () => open(img);
       anchor.after(button);
       seen.add(img);
