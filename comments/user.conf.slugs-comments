@@ -1,0 +1,6 @@
+location = /new/photo-comments {
+    limit_except GET POST { deny all; }
+    client_max_body_size 8k;
+    proxy_set_header X-Slugs-Client $remote_addr;
+    proxy_pass http://127.0.0.1:9094/photo-comments;
+}

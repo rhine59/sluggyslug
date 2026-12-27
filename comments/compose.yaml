@@ -1,0 +1,17 @@
+services:
+  comments:
+    build: .
+    image: slugs-comments:1.0
+    container_name: slugs-comments
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    ports: ["127.0.0.1:9094:8080"]
+    volumes:
+      - /volume1/web/slugs/new:/site:ro
+      - comments:/data
+volumes:
+  comments:

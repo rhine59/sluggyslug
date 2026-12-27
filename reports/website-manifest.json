@@ -73723,6 +73723,11 @@
       "sha256": "e099f34144567ce74085340046ec1702d2245f763475b7c7176f7594abeb7c36"
     },
     {
+      "path": "assets/photo-comments.js",
+      "size": 5866,
+      "sha256": "e2b626643a9472f8c1a41d277de51124790f6c8be426ec8b3d4c3e1da8cf764d"
+    },
+    {
       "path": "assets/site.css",
       "size": 15038,
       "sha256": "7cd1a40d322d621c6e4cc0184256630b671b3fea3f07a07ce8770f41682316e1"
@@ -73734,8 +73739,8 @@
     },
     {
       "path": "assets/slugs-traffic.js",
-      "size": 881,
-      "sha256": "74447150008f2ef6469d1944a71d30b913aa853ad302340d52fccf5e2e124405"
+      "size": 1183,
+      "sha256": "4f854ebefa68669651e9ccb3d9cf4dd13fd95e2e42ce34ca2b1d498babc35e4f"
     },
     {
       "path": "assets/sun-viewer.css",

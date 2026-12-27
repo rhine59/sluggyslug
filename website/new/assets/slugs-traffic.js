@@ -1,3 +1,9 @@
+// Load photo comments independently of visitor analytics.
+if (location.hostname === 'slugs.org.uk' && location.pathname.startsWith('/new/') && window === window.top) {
+  const script = document.createElement('script');
+  script.src = '/new/assets/photo-comments.js';
+  document.head.append(script);
+}
 (() => {
   if (location.hostname !== 'slugs.org.uk' || !location.pathname.startsWith('/new/') ||
       window !== window.top || navigator.globalPrivacyControl || window.__slugsTraffic) return;
