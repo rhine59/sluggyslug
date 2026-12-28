@@ -73718,6 +73718,11 @@
       "sha256": "c08196fb93de50687bec23963459bf93924c603ac5433fef9841abeeb1e96b1b"
     },
     {
+      "path": "assets/changes.js",
+      "size": 2493,
+      "sha256": "d25421bdca3d51947242dfd45795ac587e5b63c31eeda924bee5875a83f7b796"
+    },
+    {
       "path": "assets/clapdale.jpg",
       "size": 106993,
       "sha256": "5d089be9d8d7268fb081d83002720cf3de9ea8c76019e19e1ba66d969a6a90d0"
@@ -76656,6 +76661,11 @@
       "path": "brain_of_a_slug/default.htm",
       "size": 2347,
       "sha256": "6956d442d8d89743f95b52d15171fd6451f71110fa3252fd9e625d15e9ba1914"
+    },
+    {
+      "path": "changes.html",
+      "size": 3068,
+      "sha256": "b0bc6d18f50caf3b8322267c31e66655490dcc8f310af80ff51deb4c4044048a"
     },
     {
       "path": "clapdale-december-2026-media/photo-01.jpeg",
@@ -101074,8 +101084,8 @@
     },
     {
       "path": "index.html",
-      "size": 6634,
-      "sha256": "f03cc1e1fc3c2331b29f2ce1e9c5d6e1a1887720421e9814bd722671623aab3f"
+      "size": 6931,
+      "sha256": "9f0cdb44268f570877a2327e400136a5df50130d34f8186d6580e1894e2c53b2"
     },
     {
       "path": "link-repair-report.html",

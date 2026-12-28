@@ -11,8 +11,10 @@ services:
     volumes:
       - /volume1/web/slugs/new:/site:ro
       - /volume1/web/slugs/new/search-data:/output
+      - change-state:/state
       - comments-db:/comments-db:ro
 volumes:
+  change-state:
   comments-db:
     external: true
     name: slugs-comments_comments

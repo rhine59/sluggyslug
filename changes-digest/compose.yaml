@@ -1,0 +1,15 @@
+services:
+  digest:
+    build: .
+    container_name: slugs-changes-digest
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    ports: ["127.0.0.1:9096:8080"]
+    volumes:
+      - digest:/data
+      - ./secret:/secret:ro
+      - /volume1/web/slugs/new/search-data:/feed:ro
+volumes:
+  digest:

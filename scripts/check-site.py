@@ -38,6 +38,7 @@ for page,value in refs:
  path=unquote(u.path);kind='new' if path=='/new' or path.startswith('/new/') else 'original';rel=path[5:] if path.startswith('/new/') else '' if path=='/new' else path.lstrip('/')
  candidates=[rel]+[rel.rstrip('/')+'/'+x for x in ['index.html','index.htm','INDEX.HTML','INDEX.HTM']]
  if not rel:candidates=['index.html','index.htm']
+ if kind=='new' and rel in {'search-data/changes.xml','changes-subscribe'}:continue
  if not any(x in files[kind] for x in candidates):errors.append(page+' -> '+value)
  checked+=1
 print('Checked',checked,'local references; NAS-only photographs not downloaded:',skipped)
