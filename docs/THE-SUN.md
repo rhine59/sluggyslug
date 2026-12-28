@@ -19,3 +19,5 @@ Retain assets/sun-viewer.css and the deferred assets/sun-viewer.js script in eve
 Angus Wood is filed under People → Tributes & obituaries. Keep its existing gallery URL and media paths. Preserve this placement on future imports and never add it back to The Sun index during a refresh.
 
 Songbook is a separate top-menu gallery. Its source folder is Songbook under Documents/thesun. The first import used IMG_6778.jpeg through IMG_6793.jpeg and excluded three unrelated screenshots. Keep it out of The Sun issue index.
+
+The 1999, 2001 and 2002 scan galleries are listed under their years on Newsletters. Preserve their gallery URLs, media paths and placement when updating the Sun index.
