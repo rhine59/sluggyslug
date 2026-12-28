@@ -41,7 +41,7 @@ def updates():
 
 def page(message, action=None, token=None):
     return render_template_string('''<!doctype html><html lang="en"><meta charset="utf-8">
-<title>SLUGS changes digest</title><meta name="referrer" content="no-referrer">
+<title>SLUGS changes digest</title><meta name="referrer" content="same-origin">
 <main><h1>SLUGS changes digest</h1><p>{{ message }}</p>
 {% if action %}<form method="post" action="/new/changes-subscribe">
 <input type="hidden" name="action" value="{{ action }}"><input type="hidden" name="token" value="{{ token }}">
@@ -51,7 +51,8 @@ def page(message, action=None, token=None):
 @app.after_request
 def headers(response):
     response.headers['Cache-Control'] = 'no-store'
-    response.headers['Referrer-Policy'] = 'no-referrer'
+    response.headers['Referrer-Policy'] = 'same-origin'
+    response.headers['Content-Security-Policy'] = "default-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
     response.headers['X-Content-Type-Options'] = 'nosniff'
     return response
 
@@ -68,7 +69,9 @@ def subscription():
                 return page('This subscription link has expired or is invalid.'),404
             if request.method == 'GET':
                 return page('Confirm your email subscription.' if action=='confirm' else 'Stop receiving the archive digest.',action,token)
-            if request.headers.get('Origin') != ORIGIN:
+            # The one-time email token authorizes this action. Browsers may send
+            # a null origin if a previously loaded form used no-referrer.
+            if request.headers.get('Origin') not in (ORIGIN, 'null'):
                 abort(403)
             if action=='confirm':
                 if not row[0]:
