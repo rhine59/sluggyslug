@@ -29,7 +29,7 @@ function exportTraffic(DateTimeImmutable $today, DateTimeZone $utc, string $targ
         foreach ($query as $row) {
             $n=(int)$row['visits'];
             $label=$row['label'];
-            if ($n<5 || count($groups[$kind])>=10) {
+            if ($kind==='channels' && ($n<5 || count($groups[$kind])>=10)) {
                 $other+=$n;
                 continue;
             }
@@ -62,7 +62,7 @@ function exportTraffic(DateTimeImmutable $today, DateTimeZone $utc, string $targ
     $other = 0;
     foreach ($towns as $town) {
         $count = (int)$town['visits'];
-        if (!$town['location_city'] || $count<5 || count($groups['towns'])>=10) {
+        if (!$town['location_city']) {
             $other += $count;
             continue;
         }
