@@ -69,6 +69,41 @@ function exportTraffic(DateTimeImmutable $today, DateTimeZone $utc, string $targ
         $groups['towns'][] = [$town['location_city'], $count, strtoupper($town['location_country'] ?? '')];
     }
     if ($other>0) $groups['towns'][] = ['Other or unknown', $other];
+    $searches = $db->prepare(
+        'SELECT COUNT(*) AS searches, COALESCE(SUM(l.search_count=0),0) AS empty_searches
+         FROM matomo_log_link_visit_action l
+         JOIN matomo_log_action a ON a.idaction=l.idaction_name AND a.type=8
+         WHERE l.idsite=1 AND l.server_time>=? AND l.server_time<?'
+    );
+    $searches->execute($dates);
+    $search = $searches->fetch(PDO::FETCH_ASSOC);
+    $groups['searches'] = (int)$search['searches'];
+    $groups['emptySearches'] = (int)$search['empty_searches'];
+    // An explicit list keeps names, addresses and other free text out of the public file.
+    $topics = [
+        'Clapdale','Tresviso','Borrowdale','Patterdale','Lancaster','Yorkshire','Derbyshire',
+        'Spain','France','Austria','Chartreuse','Picos','Caving','Speleology','Songbook',
+        'The Sun','Newsletters','Photos','Expeditions','Club history','Reports','Events',
+        'Gaping Gill','Ease Gill','Leck Fell','Ingleborough','White Scar Cave','Mulu',
+        'Caving maps','Cave surveying','Rawhead Christmas','Lancaster University',
+    ];
+    for ($year=1960; $year<=(int)$today->format('Y'); $year++) $topics[]=(string)$year;
+    $labels = array_combine(array_map('strtolower',$topics),$topics);
+    $keywords = $db->prepare(
+        'SELECT LOWER(TRIM(a.name)) AS term, COUNT(*) AS searches
+         FROM matomo_log_link_visit_action l
+         JOIN matomo_log_action a ON a.idaction=l.idaction_name AND a.type=8
+         WHERE l.idsite=1 AND l.server_time>=? AND l.server_time<?
+         GROUP BY LOWER(TRIM(a.name)) HAVING COUNT(*)>=3
+         ORDER BY searches DESC, term'
+    );
+    $keywords->execute($dates);
+    $groups['popularSearches'] = [];
+    foreach ($keywords as $row) {
+        if (!isset($labels[$row['term']])) continue;
+        $groups['popularSearches'][] = [$labels[$row['term']],(int)$row['searches']];
+        if (count($groups['popularSearches'])===10) break;
+    }
     $data=['through'=>$today->modify('-1 day')->format('Y-m-d'),'daily'=>$daily]+$groups;
     $tmp=tempnam(dirname($target), '.traffic-');
     if (!$tmp) throw new RuntimeException('Cannot create output file');

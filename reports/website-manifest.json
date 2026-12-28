@@ -73704,8 +73704,8 @@
     },
     {
       "path": "analytics.html",
-      "size": 3846,
-      "sha256": "5c8a5da309ded8be0dbf96e2e9201ea221f113a69716a528c79f87b22f0f3189"
+      "size": 4182,
+      "sha256": "b702bfcbe130350ab37bede4223b17b8aeee30a73e83e7739b5c2540ea33c74e"
     },
     {
       "path": "angus.htm",
@@ -73714,8 +73714,8 @@
     },
     {
       "path": "assets/archive-search.js",
-      "size": 3694,
-      "sha256": "15fd5c4d7c92d9a9cd08e01423a5d8a4dd0db2d3edac224d93995c24f67ec112"
+      "size": 4330,
+      "sha256": "c08196fb93de50687bec23963459bf93924c603ac5433fef9841abeeb1e96b1b"
     },
     {
       "path": "assets/clapdale.jpg",
@@ -73739,8 +73739,8 @@
     },
     {
       "path": "assets/public-analytics.js",
-      "size": 2089,
-      "sha256": "f10390d399da73e442661b7302a247062a42f24507ce0061c5d03bc474ff28a7"
+      "size": 2514,
+      "sha256": "fcc6db6bd57fc168c58010195085c79a3a3d73d6c62dc1c52fee3bf7bf560a81"
     },
     {
       "path": "assets/site.css",
@@ -105525,7 +105525,7 @@
     {
       "path": "search.html",
       "size": 3379,
-      "sha256": "80b9ee6ab71ba572de6a8ee539783dbedd3b955abd67b946cbe6ba30006e3bc8"
+      "sha256": "a2e0b722b65179c05527a2481d3099eb4b85a9e6ca9285c0e056e6184f39073a"
     },
     {
       "path": "slugs.css",

@@ -66,7 +66,22 @@
   const params = new URLSearchParams(location.search);
   input.value = params.get('q') || '';
   if ([...category.options].some(o => o.value === params.get('kind'))) category.value = params.get('kind');
-  form.addEventListener('submit', event => {event.preventDefault(); clearTimeout(timer); search(true);});
+  function trackSearch() {
+    const term = input.value.trim().slice(0, 160);
+    if (!term || !window.__slugsTraffic || !Array.isArray(window._paq)) return;
+    window._paq.push(['trackSiteSearch', term, category.value || 'All content', matches.length]);
+  }
+  let submitted = false;
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    clearTimeout(timer);
+    if (!rows) {
+      submitted = true;
+      return;
+    }
+    search(true);
+    trackSearch();
+  });
   form.addEventListener('input', () => {clearTimeout(timer); timer = setTimeout(() => search(true), 120);});
   more.addEventListener('click', append);
   fetch('/new/search-data/archive-index.json', {cache:'no-cache'})
@@ -74,6 +89,10 @@
     .then(data => {
       rows = data.map(([url,title,kind,content,comments = []]) => [url,title,kind,comments,normal(title+' '+decodeURIComponent(url)),normal(content+' '+comments.join(' '))]);
       search(false);
+      const referrer = document.referrer ? new URL(document.referrer) : null;
+      const fromHome = referrer?.origin === location.origin &&
+        ['/new/', '/new/index.html'].includes(referrer.pathname);
+      if (submitted || fromHome) trackSearch();
     })
     .catch(() => {status.textContent = 'The search index could not load. Refresh this page to try again.';});
 })();

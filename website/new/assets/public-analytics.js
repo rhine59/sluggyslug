@@ -23,9 +23,13 @@
   try {
     const response = await fetch('/new/analytics-data/traffic.json', {cache:'no-cache'});
     if (!response.ok) throw new Error('Report unavailable');
-    const {through, daily, channels, countries, pages = [], towns = []} = await response.json();
+    const {through, daily, channels, countries, pages = [], towns = [], searches = 0, emptySearches = 0, popularSearches = []} = await response.json();
     const total = daily.reduce((sum, [,count]) => sum + count, 0);
     status.textContent = `${total.toLocaleString('en-GB')} recorded visits in the 30 days through ${date.format(new Date(through))}.`;
+    document.querySelector('#search-traffic').textContent =
+      `${searches.toLocaleString('en-GB')} submitted searches, including ${emptySearches.toLocaleString('en-GB')} with no results.`;
+    if (popularSearches.length) chart('#popular-searches', popularSearches);
+    else document.querySelector('#popular-searches').textContent = 'No popular terms to show yet.';
     chart('#daily-traffic', daily.slice().reverse(), value => date.format(new Date(value)));
     chart('#traffic-channels', channels);
     const countryLabel = code => /^[A-Z]{2}$/.test(code || '') ? countryNames.of(code) : code;
