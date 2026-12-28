@@ -73703,6 +73703,11 @@
       "sha256": "4738229d7fd2d219914ce5cb0b33b0de9cdb0a3995d203d4d3bfeda12a8a3f2d"
     },
     {
+      "path": "analytics.html",
+      "size": 2900,
+      "sha256": "54382c8e6ac90cc80db2802bf4968a345b4889e47cf7c85672808a151ed4094b"
+    },
+    {
       "path": "angus.htm",
       "size": 3412,
       "sha256": "3712f98c393742ee1cf66fa78f5ce8cf8e1539f3a78b5145c758eadbaed034e3"
@@ -77114,8 +77119,8 @@
     },
     {
       "path": "events.html",
-      "size": 40937,
-      "sha256": "b1bf4b9ccbcde86d17d9452d3c4bde529cd219e174494f76fe7ca4682ec1c3cb"
+      "size": 40975,
+      "sha256": "95322d77c3a5a94ed02ca738dc85e0fa69186c908d8fd633ba3bafc660b31929"
     },
     {
       "path": "events2017.pdf",
@@ -77124,8 +77129,8 @@
     },
     {
       "path": "history.html",
-      "size": 7200,
-      "sha256": "195619364211a604b587ccff364c806e6072ce9f89e65492e297d040ee39b607"
+      "size": 7238,
+      "sha256": "d04f7981b0c6fea5f7a1b2dbf6d82749aade593867bcc079108a89191b9fb35f"
     },
     {
       "path": "images/13julybernies/default.htm",
@@ -100579,13 +100584,13 @@
     },
     {
       "path": "index.html",
-      "size": 6596,
-      "sha256": "f85228ede33717707fd1de57241cc2b89d53c6501728654d1b82de3bdcb062c1"
+      "size": 6634,
+      "sha256": "f03cc1e1fc3c2331b29f2ce1e9c5d6e1a1887720421e9814bd722671623aab3f"
     },
     {
       "path": "link-repair-report.html",
-      "size": 6620,
-      "sha256": "e0ede27d8b9e115759b265b4bbb105e8945d92b446e2872549664dad257943cc"
+      "size": 6658,
+      "sha256": "dc9b2bf8137f1ddcc1fe4e59861c051fa8ead8017ad70533c69fe9c79f539ee1"
     },
     {
       "path": "link-repair-report.md",
@@ -100599,8 +100604,8 @@
     },
     {
       "path": "newsletters.html",
-      "size": 16380,
-      "sha256": "dee5915ac36354b37e2b080173f55ccf4e318f67ec3f5d6dd49857458fff91b6"
+      "size": 16418,
+      "sha256": "283ee7098d3a90b8b949bfcce5b18876b80299781747583bed8901532305a53e"
     },
     {
       "path": "oddsand.html",
@@ -105499,13 +105504,13 @@
     },
     {
       "path": "people.html",
-      "size": 5703,
-      "sha256": "5d57d25ded74f7ca77585ec33aa154ada2ec5e8558f693648d581f7b9077e525"
+      "size": 5741,
+      "sha256": "3a43ed6324ee09ccf72c6507f52417e25541c3c9e11fdc4280bea654d8116a8a"
     },
     {
       "path": "photos.html",
-      "size": 17786,
-      "sha256": "b4642737e55496e4907b23b5ea9e3e8b79f4b02be0a3e6741141f8056efe21b4"
+      "size": 17824,
+      "sha256": "c050e5cb92e59afa6a94a04439db74e5e5dd55d08b49d20362313a71553de2c8"
     },
     {
       "path": "photos20210221.html",
@@ -105514,8 +105519,8 @@
     },
     {
       "path": "search.html",
-      "size": 3341,
-      "sha256": "083eb76f80c50537345f4a4f2a4fb0c5204f718e9eb28c7f898d544d51b38083"
+      "size": 3379,
+      "sha256": "80b9ee6ab71ba572de6a8ee539783dbedd3b955abd67b946cbe6ba30006e3bc8"
     },
     {
       "path": "slugs.css",
@@ -105684,8 +105689,8 @@
     },
     {
       "path": "songbook.html",
-      "size": 7950,
-      "sha256": "e495af1fac634f4947a2a287cb5e8e7680581b78380a739dea9a97d12501dda0"
+      "size": 7988,
+      "sha256": "f2125c0bea5b4013ef56f35e99736e662ad1e44d858d4ff6e503977069c4d9aa"
     },
     {
       "path": "temp.html",
@@ -105694,63 +105699,63 @@
     },
     {
       "path": "the-sun-1983.html",
-      "size": 9322,
-      "sha256": "84d4e0ca20bff1da40f1d1458d4fb8c3c0a7e6b89c632dae768cb0b41e1d53e2"
+      "size": 9360,
+      "sha256": "3450e592d76cc8eedc56c79f1e6abe7174db045076faf01593a25630cf22b8c8"
     },
     {
       "path": "the-sun-1984-review.html",
-      "size": 10228,
-      "sha256": "8987108fb1bf9c491fd412629c20e91a429271e3dbf4c9994704d80d74069560"
+      "size": 10266,
+      "sha256": "8b212bb8c931aaa84ed19ad8b0e1e09c728d08aca89ea84e679eba3e70282c99"
     },
     {
       "path": "the-sun-1984.html",
-      "size": 10650,
-      "sha256": "9d04e8df6995216a9d39901533e5a3c794ff43545f237a3710130a558136e96e"
+      "size": 10688,
+      "sha256": "104b7852f1162bf314782fa7d8bd01b2c2b189e865a671bb49e9ff5d060d758d"
     },
     {
       "path": "the-sun-1985.html",
-      "size": 7994,
-      "sha256": "f0b925019c2d30d752810210d35caa3682d6ae0bcea9c3d70a8ebe845eb3132c"
+      "size": 8032,
+      "sha256": "3ec6deb1d0cdfb12fbab2383bf4aca6a90fc122e2a75ce1367b7fab7603e1c6c"
     },
     {
       "path": "the-sun-1988.html",
-      "size": 8326,
-      "sha256": "e8d3c980e800d4318c25dc6d3d309b6fc8c7c6b407311554690b5e9decccee46"
+      "size": 8364,
+      "sha256": "529546d7a4197eabe42221bd1cb8297b99e03a0028f237ddb078a53718e844ef"
     },
     {
       "path": "the-sun-1999.html",
-      "size": 3692,
-      "sha256": "4ea73131ca6f5390b928fb1c10c408cc4ba7904bce1f8cf0a00383517f1e7df0"
+      "size": 3730,
+      "sha256": "6f4d97ba00226039b5d2c59ae23881fc8ab43cdbd022b92f4d04c6b902f73ea2"
     },
     {
       "path": "the-sun-2001.html",
-      "size": 3692,
-      "sha256": "af2c1cc82e373faf5b9ca42caf1a45dcc90ee29a687a72bc89d1696fc30bfada"
+      "size": 3730,
+      "sha256": "802153ede51889adb65eafdf12866913b36cabbbd2bdf39cf003be9a1db92ddc"
     },
     {
       "path": "the-sun-2002.html",
-      "size": 3362,
-      "sha256": "7b6c007cfc901c4efb6c462d9833225119e4bb4aa43a0050bab8635752f644f0"
+      "size": 3400,
+      "sha256": "3d57fb30e179f8b65e293c0e486d3293cca252c18e463ee651217873cb24a8f3"
     },
     {
       "path": "the-sun-angus-wood.html",
-      "size": 3777,
-      "sha256": "935e33f23da045ec0185affbbe15924b0a530cea94f1e2b885a9fbde0fd82568"
+      "size": 3815,
+      "sha256": "b1085209dc2794a8706edcfa5dd6db817af3de410442a89c6fa9017c221431ca"
     },
     {
       "path": "the-sun-april-to-august-1986.html",
-      "size": 7690,
-      "sha256": "9526c92aa9694736d1dd570c2ffded6ba99b3f5813016cfa11e03a8e9bbf4bb3"
+      "size": 7728,
+      "sha256": "db083c34d141a4160ab08da4383e925834db4b07496ce6be86dc0f71e04e60be"
     },
     {
       "path": "the-sun-december-1982.html",
-      "size": 8184,
-      "sha256": "fbef1d221326ceb156c4b9a481caeb20ceb399301e4b294dd0446065fa319470"
+      "size": 8222,
+      "sha256": "c5dab04b80c2ad1369b9dbf6ca5aedc597208f7cade64cc6121339ac104fe367"
     },
     {
       "path": "the-sun-march-1981.html",
-      "size": 6586,
-      "sha256": "93adaa9aa47450508746ed3f17fa7b5f479cb7012c0719a44c3ab6ed66f5656a"
+      "size": 6624,
+      "sha256": "35f87de23ee1943d3f80f89507a8dff1dab047fa4eb0616ed811bb8786912e64"
     },
     {
       "path": "the-sun-media/1980-november/page-01.jpeg",
@@ -107364,28 +107369,28 @@
     },
     {
       "path": "the-sun-miscellaneous.html",
-      "size": 6344,
-      "sha256": "c9c2097145700cfbca6ce91a18fd4dc1925c7dfbd023065de3a2fbabaa8b5e71"
+      "size": 6382,
+      "sha256": "a0aec880efdc5ad1797097dda722969d619b009a9126ed88763ec44509408406"
     },
     {
       "path": "the-sun-november-1980.html",
-      "size": 5978,
-      "sha256": "fc517e07a2cbdf54ea7ca50d23e3bbbb8d8c9eaf72ea36309f2c09262d24136e"
+      "size": 6016,
+      "sha256": "e761115d07147862da4214fd3695712896703e903a8874173809ec78a7fee351"
     },
     {
       "path": "the-sun-october-1982.html",
-      "size": 5944,
-      "sha256": "8932f769cd6124f9ddc5b481bd49fd86a346ace3aaf53b561912c1b34ca18183"
+      "size": 5982,
+      "sha256": "740a15d9e946badf5d00cc0694809d81d45513addf77eda803ebe8472fa8f1c5"
     },
     {
       "path": "the-sun.html",
-      "size": 3746,
-      "sha256": "0a054a9451f31f83347b83cd3c55a0a7c16d3e88e562ef44f362c846a3339392"
+      "size": 3784,
+      "sha256": "ce979a10a0850195936e459193579b090d2645791cf87d684a973da9ff59c9a5"
     },
     {
       "path": "writing.html",
-      "size": 3841,
-      "sha256": "a0035c7eaac9bb93932d113d11430702d486cd9feca3ab8dcf2e10e60bd766c3"
+      "size": 3879,
+      "sha256": "d74c68ae6c54ae21235ff49932682ff092ba11843943a455fda84c879dc89d55"
     },
     {
       "path": "writing/a_slug.pdf",
