@@ -73704,8 +73704,8 @@
     },
     {
       "path": "analytics.html",
-      "size": 2580,
-      "sha256": "47bcd5f48974f5a5491e90adfbc4b5627634b5a459d720a9afcc6b054cf75bca"
+      "size": 3478,
+      "sha256": "b38c39b5d94a3b98066f510fc10cee02e88912cb3e2b05166491d40aa8458b47"
     },
     {
       "path": "angus.htm",
@@ -73736,6 +73736,11 @@
       "path": "assets/photo-comments.js",
       "size": 5773,
       "sha256": "1d6c4e39ded8c6f9d4d44a8980e4c4d1b6f9b3574fe32732bbb904b4f8177f93"
+    },
+    {
+      "path": "assets/public-analytics.js",
+      "size": 1778,
+      "sha256": "bdaa679158b1fc229c127d94bfd6f5618911341ba6769a73d3764f6be4ffc312"
     },
     {
       "path": "assets/site.css",
