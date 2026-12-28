@@ -11,8 +11,14 @@ IFS= read -r password
 stty echo
 trap - EXIT HUP INT TERM
 printf '\n' >&2
-password=$(printf '%s' "$password" | tr -d ' ')
-test "${#password}" = 16
+password=$(printf '%s' "$password" | /usr/bin/python3 -c 'import sys; print("".join(sys.stdin.read().split()))')
+case "$password" in
+  *[!a-z]*|'') printf 'Use the 16-letter Google app password.\n' >&2; exit 1 ;;
+esac
+if [ "${#password}" -ne 16 ]; then
+  printf 'Use the 16-letter Google app password.\n' >&2
+  exit 1
+fi
 temp=$(mktemp secret/.gmail.XXXXXX)
 printf '%s\n' "$password" > "$temp"
 unset password
