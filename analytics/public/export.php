@@ -37,6 +37,38 @@ function exportTraffic(DateTimeImmutable $today, DateTimeZone $utc, string $targ
         }
         if ($other>0) $groups[$kind][]=['Other or grouped', $other];
     }
+    $pages = $db->prepare(
+        'SELECT a.name, COUNT(*) AS views FROM matomo_log_link_visit_action l
+         JOIN matomo_log_action a ON a.idaction=l.idaction_url AND a.type=1
+         WHERE l.idsite=1 AND l.server_time>=? AND l.server_time<?
+         GROUP BY a.name ORDER BY views DESC, a.name LIMIT 10'
+    );
+    $dates = [$boundary($start), $boundary($today)];
+    $pages->execute($dates);
+    $groups['pages'] = [];
+    foreach ($pages as $page) {
+        $path = parse_url('https://' . preg_replace('~^https?://~i', '', $page['name']), PHP_URL_PATH);
+        if (is_string($path) && str_starts_with($path, '/new/')) {
+            $groups['pages'][] = [$path, (int)$page['views']];
+        }
+    }
+    $towns = $db->prepare(
+        'SELECT location_city, location_country, COUNT(*) AS visits FROM matomo_log_visit
+         WHERE idsite=1 AND visit_first_action_time>=? AND visit_first_action_time<?
+         GROUP BY location_city, location_country ORDER BY visits DESC'
+    );
+    $towns->execute($dates);
+    $groups['towns'] = [];
+    $other = 0;
+    foreach ($towns as $town) {
+        $count = (int)$town['visits'];
+        if (!$town['location_city'] || $count<5 || count($groups['towns'])>=10) {
+            $other += $count;
+            continue;
+        }
+        $groups['towns'][] = [$town['location_city'], $count, strtoupper($town['location_country'] ?? '')];
+    }
+    if ($other>0) $groups['towns'][] = ['Other or unknown', $other];
     $data=['through'=>$today->modify('-1 day')->format('Y-m-d'),'daily'=>$daily]+$groups;
     $tmp=tempnam(dirname($target), '.traffic-');
     if (!$tmp) throw new RuntimeException('Cannot create output file');
@@ -56,12 +88,14 @@ while (true) {
     $cutoff=$now->setTime(2,0);
     if ($now<$cutoff) $cutoff=$cutoff->modify('-1 day');
     clearstatcache(true,$target);
-    if (!is_file($target) || filemtime($target)<$cutoff->getTimestamp()) {
+    if (in_array('--once', $argv, true) || !is_file($target) || filemtime($target)<$cutoff->getTimestamp()) {
         try {
             exportTraffic($cutoff->setTime(0,0),$utc,$target);
         } catch (Throwable $error) {
+            if (in_array('--once', $argv, true)) exit(1);
             fwrite(STDERR,'Traffic export failed: '.get_class($error).PHP_EOL);
         }
     }
+    if (in_array('--once', $argv, true)) break;
     sleep(60);
 }
